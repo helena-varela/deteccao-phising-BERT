@@ -1,0 +1,26 @@
+\begin{tabular}{llrrr}
+\toprule
+ &  & p50 (ms) & p95 (ms) & parâmetros (M) \\
+dispositivo & modelo &  &  &  \\
+\midrule
+CPU & BERTimbau (multitarefa) & 327.89 & 770.65 & 108.94 \\
+\cline{1-5}
+CUDA & BERTimbau (multitarefa) & 15.49 & 21.00 & 108.94 \\
+\cline{1-5}
+CPU & BERTimbau (tarefa única) & 306.58 & 746.71 & 108.94 \\
+\cline{1-5}
+CUDA & BERTimbau (tarefa única) & 20.32 & 24.49 & 108.94 \\
+\cline{1-5}
+CPU & DistilBERT-PT (multitarefa) & 145.10 & 360.35 & 66.41 \\
+\cline{1-5}
+CUDA & DistilBERT-PT (multitarefa) & 9.20 & 10.28 & 66.41 \\
+\cline{1-5}
+CPU & BERTimbau congelado + RL & 286.19 & 736.95 & 108.93 \\
+\cline{1-5}
+CUDA & BERTimbau congelado + RL & 16.76 & 18.79 & 108.93 \\
+\cline{1-5}
+\multirow[t]{2}{*}{CPU} & TF-IDF + SVM & 3.97 & 4.50 & 0.25 \\
+ & Regras estáticas & 1.06 & 2.41 & 0.00 \\
+\cline{1-5}
+\bottomrule
+\end{tabular}

@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrr}
+\toprule
+ & só o principal acerta & só a alternativa acerta & p (exato) & p (Holm) & significativo (α = 0,05) \\
+comparação &  &  &  &  &  \\
+\midrule
+BERTimbau (multitarefa) × BERTimbau (tarefa única) & 10 & 6 & 0.4545 & 0.9090 & False \\
+BERTimbau (multitarefa) × DistilBERT-PT (multitarefa) & 27 & 21 & 0.4709 & 0.9090 & False \\
+BERTimbau (multitarefa) × BERTimbau congelado + RL & 76 & 22 & 0.0000 & 0.0000 & True \\
+BERTimbau (multitarefa) × TF-IDF + SVM & 31 & 20 & 0.1608 & 0.4823 & False \\
+BERTimbau (multitarefa) × Regras estáticas & 72 & 23 & 0.0000 & 0.0000 & True \\
+\bottomrule
+\end{tabular}

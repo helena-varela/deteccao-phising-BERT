@@ -1,0 +1,6 @@
+comparação,só o principal acerta,só a alternativa acerta,p (exato),p (Holm),"significativo (α = 0,05)"
+BERTimbau (multitarefa) × BERTimbau (tarefa única),10,6,0.454498291015625,0.90899658203125,False
+BERTimbau (multitarefa) × DistilBERT-PT (multitarefa),27,21,0.470879013621712,0.90899658203125,False
+BERTimbau (multitarefa) × BERTimbau congelado + RL,76,22,3.896413240891272e-08,1.9482066204456358e-07,True
+BERTimbau (multitarefa) × TF-IDF + SVM,31,20,0.16077960181198847,0.4823388054359654,False
+BERTimbau (multitarefa) × Regras estáticas,72,23,4.757482385242055e-07,1.902992954096822e-06,True

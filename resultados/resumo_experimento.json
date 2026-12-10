@@ -1,0 +1,247 @@
+{
+  "fonte": "Catálogo de Fraudes do CAIS/RNP (amostra)",
+  "tarefa": "tema do golpe (cabeça de classe) + gatilhos persuasivos (cabeça multirrótulo)",
+  "rotulos": "pré-anotação automática (tema por metadados do CAIS; gatilhos por léxico)",
+  "mencoes_idosos": {
+    "fraudes coletadas": 2740,
+    "citam idosos na descrição do CAIS": 1,
+    "citam idosos no texto da mensagem": 5,
+    "citam idosos em qualquer um dos dois": 5
+  },
+  "classes": [
+    "fraude_bancaria",
+    "falso_alerta_seguranca",
+    "cobranca_indevida",
+    "premio_sorteio",
+    "recadastramento",
+    "entrega_encomenda",
+    "outros"
+  ],
+  "configuracao": {
+    "seed": 42,
+    "data_dir": "dados",
+    "output_dir": "resultados",
+    "use_drive": false,
+    "cais_sample_size": 3000,
+    "cais_first_id": 1,
+    "cais_workers": 4,
+    "cais_delay": 1.0,
+    "near_duplicate_threshold": 0.9,
+    "min_theme_size": 60,
+    "review_sample_size": 200,
+    "val_size": 0.15,
+    "test_size": 0.15,
+    "bert_model": "neuralmind/bert-base-portuguese-cased",
+    "distil_model": "adalbertojunior/distilbert-portuguese-cased",
+    "max_length": 512,
+    "max_subject_tokens": 64,
+    "head_ratio": 0.25,
+    "batch_size": 16,
+    "eval_batch_size": 64,
+    "epochs": 4,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "dropout": 0.1,
+    "trigger_loss_weight": 1.0,
+    "patience": 2,
+    "grad_clip": 1.0,
+    "n_bootstrap": 1000,
+    "latency_samples": 50,
+    "perturbation_rates": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "attribution_examples_per_trigger": 60,
+    "run_distilbert": true,
+    "run_single_task_ablation": true
+  },
+  "divisao": {
+    "Treino": {
+      "mensagens": 1732,
+      "de": "03/2008",
+      "até": "01/2018",
+      "Fraude bancária": 421,
+      "Falso alerta de segurança": 307,
+      "Cobrança indevida": 217,
+      "Prêmio ou sorteio": 209,
+      "Recadastramento e benefícios": 75,
+      "Entrega de encomenda": 41,
+      "Outros": 462
+    },
+    "Validação": {
+      "mensagens": 371,
+      "de": "01/2018",
+      "até": "03/2020",
+      "Fraude bancária": 65,
+      "Falso alerta de segurança": 112,
+      "Cobrança indevida": 86,
+      "Prêmio ou sorteio": 28,
+      "Recadastramento e benefícios": 8,
+      "Entrega de encomenda": 11,
+      "Outros": 61
+    },
+    "Teste (mais recentes)": {
+      "mensagens": 371,
+      "de": "03/2020",
+      "até": "10/2026",
+      "Fraude bancária": 28,
+      "Falso alerta de segurança": 100,
+      "Cobrança indevida": 133,
+      "Prêmio ou sorteio": 28,
+      "Recadastramento e benefícios": 23,
+      "Entrega de encomenda": 19,
+      "Outros": 40
+    }
+  },
+  "limiares_gatilhos": {
+    "BERTimbau (multitarefa)": {
+      "autoridade": 0.5499999999999999,
+      "prova_social": 0.25,
+      "afinidade_engano": 0.6,
+      "compromisso_reciprocidade": 0.5499999999999999,
+      "distracao": 0.35
+    },
+    "DistilBERT-PT (multitarefa)": {
+      "autoridade": 0.65,
+      "prova_social": 0.1,
+      "afinidade_engano": 0.6,
+      "compromisso_reciprocidade": 0.5499999999999999,
+      "distracao": 0.3
+    },
+    "BERTimbau congelado + RL": {
+      "autoridade": 0.44999999999999996,
+      "prova_social": 0.5499999999999999,
+      "afinidade_engano": 0.25,
+      "compromisso_reciprocidade": 0.49999999999999994,
+      "distracao": 0.15
+    },
+    "TF-IDF + SVM": {
+      "autoridade": 0.5499999999999999,
+      "prova_social": 0.39999999999999997,
+      "afinidade_engano": 0.44999999999999996,
+      "compromisso_reciprocidade": 0.44999999999999996,
+      "distracao": 0.44999999999999996
+    }
+  },
+  "deduplicacao": {
+    "mensagens antes da deduplicação": 2740,
+    "duplicatas exatas": 33,
+    "removidas (exatas + aproximadas)": 266,
+    "campanhas com temas conflitantes": 34,
+    "mensagens restantes": 2474
+  },
+  "metricas": [
+    {
+      "modelo": "BERTimbau (multitarefa)",
+      "conjunto": "validacao",
+      "acuracia": 0.8301886792452831,
+      "macro_f1": 0.7825623821709927,
+      "weighted_f1": 0.8273780138230725,
+      "balanced_accuracy": 0.7868587100226173,
+      "macro_pr_auc": 0.8081183413597658
+    },
+    {
+      "modelo": "BERTimbau (multitarefa)",
+      "conjunto": "teste",
+      "acuracia": 0.7223719676549866,
+      "macro_f1": 0.6458271790785926,
+      "weighted_f1": 0.7089442025754501,
+      "balanced_accuracy": 0.6655506001027414,
+      "macro_pr_auc": 0.704295168124288
+    },
+    {
+      "modelo": "BERTimbau (tarefa única)",
+      "conjunto": "validacao",
+      "acuracia": 0.8221024258760108,
+      "macro_f1": 0.764578063337547,
+      "weighted_f1": 0.8208074436284666,
+      "balanced_accuracy": 0.7639064614379139,
+      "macro_pr_auc": 0.8114438606163965
+    },
+    {
+      "modelo": "BERTimbau (tarefa única)",
+      "conjunto": "teste",
+      "acuracia": 0.7115902964959568,
+      "macro_f1": 0.6330615848489073,
+      "weighted_f1": 0.7007521915971267,
+      "balanced_accuracy": 0.6569845421005932,
+      "macro_pr_auc": 0.6907330958127318
+    },
+    {
+      "modelo": "DistilBERT-PT (multitarefa)",
+      "conjunto": "validacao",
+      "acuracia": 0.7816711590296496,
+      "macro_f1": 0.7615545412553834,
+      "weighted_f1": 0.7834948432756331,
+      "balanced_accuracy": 0.8071257693616226,
+      "macro_pr_auc": 0.7700107357447742
+    },
+    {
+      "modelo": "DistilBERT-PT (multitarefa)",
+      "conjunto": "teste",
+      "acuracia": 0.706199460916442,
+      "macro_f1": 0.6644433406515372,
+      "weighted_f1": 0.7019297108132162,
+      "balanced_accuracy": 0.6755379909400832,
+      "macro_pr_auc": 0.7253333959510948
+    },
+    {
+      "modelo": "BERTimbau congelado + RL",
+      "conjunto": "validacao",
+      "acuracia": 0.6657681940700808,
+      "macro_f1": 0.6434818463294194,
+      "weighted_f1": 0.6655261152170248,
+      "balanced_accuracy": 0.648519915219033,
+      "macro_pr_auc": 0.6700533858115241
+    },
+    {
+      "modelo": "BERTimbau congelado + RL",
+      "conjunto": "teste",
+      "acuracia": 0.5768194070080862,
+      "macro_f1": 0.4903410212930595,
+      "weighted_f1": 0.5774723301615635,
+      "balanced_accuracy": 0.47481249708121226,
+      "macro_pr_auc": 0.5205836006824075
+    },
+    {
+      "modelo": "TF-IDF + SVM",
+      "conjunto": "validacao",
+      "acuracia": 0.8247978436657682,
+      "macro_f1": 0.7831929215968391,
+      "weighted_f1": 0.8223132000080574,
+      "balanced_accuracy": 0.7721336306251343,
+      "macro_pr_auc": 0.806700959401102
+    },
+    {
+      "modelo": "TF-IDF + SVM",
+      "conjunto": "teste",
+      "acuracia": 0.692722371967655,
+      "macro_f1": 0.6101032655075146,
+      "weighted_f1": 0.6771249705075773,
+      "balanced_accuracy": 0.6255263157894737,
+      "macro_pr_auc": 0.6750939925387754
+    },
+    {
+      "modelo": "Regras estáticas",
+      "conjunto": "validacao",
+      "acuracia": 0.5606469002695418,
+      "macro_f1": 0.49399739134439385,
+      "weighted_f1": 0.5405175082862392,
+      "balanced_accuracy": 0.4809283481074233,
+      "macro_pr_auc": 0.5404155069029891
+    },
+    {
+      "modelo": "Regras estáticas",
+      "conjunto": "teste",
+      "acuracia": 0.5902964959568733,
+      "macro_f1": 0.5693090304086114,
+      "weighted_f1": 0.587535952632838,
+      "balanced_accuracy": 0.5661467332928595,
+      "macro_pr_auc": 0.5460229841701144
+    }
+  ]
+}

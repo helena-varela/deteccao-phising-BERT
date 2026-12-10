@@ -1,0 +1,31 @@
+\begin{tabular}{llrrrrr}
+\toprule
+ &  & Acurácia & F1 macro & F1 ponderado & Acurácia balanceada & PR-AUC macro \\
+conjunto & modelo &  &  &  &  &  \\
+\midrule
+validacao & BERTimbau (multitarefa) & 0.830 & 0.783 & 0.827 & 0.787 & 0.808 \\
+\cline{1-7}
+teste & BERTimbau (multitarefa) & 0.722 & 0.646 & 0.709 & 0.666 & 0.704 \\
+\cline{1-7}
+validacao & BERTimbau (tarefa única) & 0.822 & 0.765 & 0.821 & 0.764 & 0.811 \\
+\cline{1-7}
+teste & BERTimbau (tarefa única) & 0.712 & 0.633 & 0.701 & 0.657 & 0.691 \\
+\cline{1-7}
+validacao & DistilBERT-PT (multitarefa) & 0.782 & 0.762 & 0.783 & 0.807 & 0.770 \\
+\cline{1-7}
+teste & DistilBERT-PT (multitarefa) & 0.706 & 0.664 & 0.702 & 0.676 & 0.725 \\
+\cline{1-7}
+validacao & BERTimbau congelado + RL & 0.666 & 0.643 & 0.666 & 0.649 & 0.670 \\
+\cline{1-7}
+teste & BERTimbau congelado + RL & 0.577 & 0.490 & 0.577 & 0.475 & 0.521 \\
+\cline{1-7}
+validacao & TF-IDF + SVM & 0.825 & 0.783 & 0.822 & 0.772 & 0.807 \\
+\cline{1-7}
+teste & TF-IDF + SVM & 0.693 & 0.610 & 0.677 & 0.626 & 0.675 \\
+\cline{1-7}
+validacao & Regras estáticas & 0.561 & 0.494 & 0.541 & 0.481 & 0.540 \\
+\cline{1-7}
+teste & Regras estáticas & 0.590 & 0.569 & 0.588 & 0.566 & 0.546 \\
+\cline{1-7}
+\bottomrule
+\end{tabular}

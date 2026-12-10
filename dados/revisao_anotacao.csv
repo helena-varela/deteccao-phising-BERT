@@ -1,0 +1,2710 @@
+id,titulo,assunto_limpo,corpo_limpo,tema,gatilhos_automaticos,tema_a1,tema_a2,gatilhos_a1,gatilhos_a2,gatilhos_a3
+cais_16533,FRAUDE - Assinatura spotify suspensa,Sua assinatura foi suspensa. [ID],"Spotify
+Olá, [ID]
+
+Identificamos que sua assinatura foi cancelada devido a um problema de pagamento.
+
+Mas não se preocupe, é fácil resolver isso e voltar a curtir suas músicas e podcasts favoritos sem interrupções.
+
+Renove sua assinatura<[ID]>
+Você está recebendo este e-mail porque seu pagamento não foi processado corretamente. Caso precise de ajuda, acesse nossa página de suporte. Spotify AB © 2025",cobranca_indevida,distracao,,,,,
+cais_15026,FRAUDE - Correios,Retire seu Objeto,"INFORMATIVO CORREIOS
+Atenção foram realizadas 3 tentativas frustradas de entrega no seu endereço.
+
+OCORRÊNCIA: Ausência de destinatário.
+STATUS: Aguardando retirada.
+
+Você está recebendo em anexo o formulário de autorização de retirada de objeto devolvido que deve ser impresso, assinado e apresentado obrigatóriamente na Agência dos Correios ou franqueada dos Correios mais próxima.
+Lembramos que o prazo é de 7 dias úteis.
+
+
+ 
+São efetuadas 3 tentativas de entrega, sendo a primeira no mesmo dia da chegada do objeto na unidade de distribuição. A segunda e a terceira tentativa são realizadas nos dias úteis subseqüentes. Caso as 3 tentativas de entrega sejam frustradas, o objeto ficará disponível para retirada pelo prazo de 7 dias corridos, após os 7 dias o objeto será encaminhado ao seu remetente de origem.
+Segue em anexo seu código de autorização de retirada.
+É so baixar e gerar.
+Política de Privacidade - © Copyright 2021 - Correios - Central de Atendimento - 3003 0100 -",entrega_encomenda,autoridade|distracao,,,,,
+cais_7993,FRAUDE - Ourocard,Ourocard e Cielo,"Promoção RedeCielo
+
+Informamos que com a fundação da REDECIELO, sendo uma união entre RedeCard e Cielo, estamos sorteando vários prêmios para utizadores desses serviços. Você gasta apenas dois minutos e concorre a viagens, iPads, notebooks, 10 mil em dinheiro entre outros prêmios. Se você possui MasterCard,Visa,American Express, entre outros Não perca tempo!
+
+Promoção 2015 Cadastre-se.",premio_sorteio,,,,,,
+cais_8878,FRAUDE - Correios devolução encomenda,CORREIOS - Notificacao de devolucao de encomenda. - [ -107124237 ],"Abrir!
+
+
+ 
+Este email está limpo de vírus e malwares porque a proteção do avast! Antivírus está ativa.
+
+
+Texto é um conjunto de palavras e frases encadeadas que permitem interpretação e transmitem uma mensagem. É qualquer obra escrita em versão original e que constitui um livro ou um documento escrito. Um texto é uma unidade linguística de extensão superior à frase.
+Em artes gráficas, o texto é a matéria escrita, por oposição a toda a parte iconográfica (ilustrações e outros elementos). É a parte principal do livro, revista ou periódico, constituída por composição maciça, desprovida de títulos, subtítulos, epígrafes, fórmulas, tabelas, etc.
+Um texto pode ser codificado, sendo formado de acordo com um código determinado impeditivo da sua leitura direta.
+Um texto tem tamanho variável e deve ser escrito com coesão e coerência. Pode ser classificado como literário e não-literário.
+Os textos literários apresentam uma função estética. Geralmente são escritos em linguagem expressiva e poética, com o objetivo de atrair o interesse e emocionar o leitor. O autor segue um determinado estilo e usa as palavras de forma harmoniosa para expressar as suas ideias. Há uma predominânc",entrega_encomenda,autoridade|compromisso_reciprocidade,,,,,
+cais_13609,FRAUDE - Netflix,Assinatura Suspensa - cod 986562,"Netflix
+ 
+[!!] %email% - Sua conta está suspensa.
+Atualize seus dados de pagamento
+Prezado(a) %email%
+Há um problema com os dados de pagamento atuais. Tentaremos novamente, mas recomendamos que você atualize essas informações.
+ATUALIZE SUA CONTA AGORA
+Dúvidas? Estamos sempre prontos para ajudar. Visite o Centro de ajuda ou entre em contato.
+–Seus amigos da Netflix
+ 
+Dúvidas? Ligue 0800-887-0201
+Estamos enviando esse email porque você é assinante Netflix. Para alterar suas preferências de email a qualquer momento, acesse a página Configurações de comunicação da sua conta.
+Não responda a este email, pois a caixa deste endereço de email não é monitorada. Para obter ajuda ou entrar em contato, acesse o Centro de ajuda em help.netflix.com.
+Esta mensagem foi enviada pela Netflix.
+SRC: 14790_pt-BR_BR
+A utilização do serviços e site Netflix está sujeita aos Termos de uso e à Declaração de privacidade.
+Netflix Entretenimento Brasil, Ltda., Av. Bernardino de Campos, 98 - 4° andar - sala 36, Paraíso, CEP 04004-040 SP Brasil",falso_alerta_seguranca,prova_social|distracao,,,,,
+cais_16360,FRAUDE - Fatura SKY,Sua Fatura Digital SKY está em Atraso. CORTE DO PLANO em [DATA] - Protocolo: [ID],"Olá <E-MAIL>,
+
+Evite o bloqueio do seu serviço.
+
+Informamos que o pagamento da sua fatura ainda não consta no nosso sistema. Se o seu sinal já está bloqueado, realize o pagamento desta fatura e seu sinal será reabilitado em até 24h.
+
+ 
+
+ '.[ID].'
+ 
+
+ '.[ID].' 
+ 
+ Para efetuar o pagamento desta fatura em caixas eletrônicos, internet ou pelo atendimento telefônico do seu banco utilize o código de barras acima, se o seu pagamento já foi efetuado, por favor, desconsidere este comunicado. 
+
+
+ AppSky 
+
+
+
+A SKY jamais solicita senhas bancárias ou informações sigilosas. Se necessário, vamos pedir apenas informações sobre meios de pagamento. Use sempre o app Minha SKY ou o site [URL] para atualizar dados cadastrais e realizar compras com segurança.
+
+Pague sua fatura em qualquer agência da rede bancária, ou se preferir, vá a uma casa lotérica, copie a sequência numérica acima e pague no caixa eletrônico ou por internet banking usando o aplicativo do seu banco apontando a camera do seu celular para o código de barras impresso acima;
+
+Ou imprima este documento em impressora jato de tinta (ink jet) ou laser em qualidade normal ou alta (Não use modo econômico), lembrando-se de não rasurar, riscar, furar ou dobrar a região onde se encontra o código de barras.",cobranca_indevida,distracao,,,,,
+cais_12684,FRAUDE - Cópia de Cheque Devolvido,Copia de cheque devolvido. Encaminhado para protesto. 782755874 Data: 31/10/2018,"Bom dia
+
+Recebemos um cheque de sua titularidade que foi devolvido. Segue em Anexo uma Copia do Cheque devolvido
+
+Devolvido motivo 22 Divergência ou insuficiência de assinatura
+Atenciosamente
+
+
+Gerente Administrativo - cobrad assessoria de credito
+caso não esteja visualizando - clique aqui.
+DATA HORA: 31/10/2018 23:30 DATA: 31/10/2018 HORA: 23:30 RANDON NUMERO: 4599670294 ID: RVGWMM4C3RMDPX3W3SVG RANDON LETRAS: ILWUNPXEVK",outros,distracao,,,,,
+cais_4719,FRAUDE - Caixa Economica Federal,Comunicado - Caixa internet Banking,"Recadastro Seguro
+
+ 
+Prezado Cliente : Seja bem vindo (a) ao Caixa Internet Banking.
+ 
+
+Informamos que desde o dia 1º de Julho de 2013, o sistema de identificação da Caixa Economica Federal atualizou, e para garantirmos o acesso aos serviços Internet Banking CAIXA, é de extrema importância confirmar essa atualização.
+
+Caso o recadastramento não seja efetuado, você não terá acesso aos servicços Caixa Internet Banking e seu acesso em todos os canais Caixa serão bloqueados. O recadastramento é simples e rápido, basta clicar no botao Iniciar Cadastror, acessar sua conta e seguir as instruçoes que irao aparecer dentro de sua conta.
+
+O recadastramento de segurança é indispensável para evitar fraudes e garantir sua segurança e comodidade.
+Clique no botao abaixo e recadastre-se em nosso sistema.
+
+ 
+
+Atendimento ao Cliente Caixa Economica Federal. S.A.
+
+2013 © Todos os direitos reservados.
+www.caixa.gov.br",recadastramento,distracao,,,,,
+cais_11026,FRAUDE - Nota Fiscal,Nota Fiscal Eletrônica - NFe 722863018512726,"Envio Automático de
+Nota Fiscal Eletrônica - NFe
+
+
+Você está recebendo em anexo o arquivo nº843138515949249 referente a uma Nota Fiscal Eletrônica.
+
+ 
+
+EMITENTE
+VJD IND. E COMÉRCIO DE ELETRÒNICOS LTDA. - SAO PAULO-SP - CNPJ 89.547.911/0882-28
+
+ 
+
+ 
+
+ 
+
+06:41:13 10/04/2017",outros,,,,,,
+cais_7010,FRAUDE - Cielo Promoções,Ganhe premios ainda hoje,Visualizar corretamente este e-mail.,premio_sorteio,distracao,,,,,
+cais_16517,FRAUDE - Falsa Notificação de Trânsito,Regularize sua situação no sistema imediatamente. [Protocolo [ID]],"Notificação de Infração de Trânsito
+
+Identificação vinculada à sua CNH (Carteira Nacional de Habilitação)
+
+Detalhes da Infração:
+
+Prezado(a) Condutor,
+
+Foi identificado um registro de infração de trânsito pendente associado à sua CNH. É necessário regularizar a situação.
+
+Data da Infração: [ID]
+Prazo para Regularização: [ID]
+Status da Infração: VENCIDA
+
+Regularize sua situação para evitar pendências em sua CNH e manter seu direito de dirigir ativo.
+
+Clique no botão abaixo para acessar o portal oficial e regularizar sua infração de trânsito.
+
+Regularizar Agora ([ID])
+
+Este e-mail foi enviado pelo sistema automático de notificações. Para dúvidas ou mais informações, acesse nossa página de suporte ([ID]) .
+
+© [ID] Portal de Notificações",cobranca_indevida,autoridade|compromisso_reciprocidade|distracao,,,,,
+cais_12699,FRAUDE - Walmart Black Friday,"Por Apenas 1.366,10 SmartTV 55 Polegadas UltraHD 4k - [ 682497803587 ]","Aproveite / Coloque seus sonhos em dia :) | Caso não consiga visualizar, acesse este link
+
+Smart TV LED Curva 55"" Samsung 55MU6300 UHD 4k com Conversor Digital 3 HDMI 2 USB Wi-Fi Espelhamento de Tela - Walmart.com
+Por apenas
+R$ 1.366,10 à vista
+ 
+ 
+Facebook Instagram Twitter Google+ Mundo Walmart
+Alguma dúvida? clique.fale com a gente por e-mail, chat ou telefone.
+
+Preços válidos até o dia 31/10/2018 às 23h59 (horário de Brasília) ou enquanto durarem nossos estoques, prevalecendo o que ocorrer primeiro.
+As compras devem ser efetuadas somente pela Internet ou pelo nosso Televendas: 3003-6080 (mencionar o código ""sltrF20160814"").
+Os preços e condições anunciados estão sujeitos a alterações sem aviso prévio.
+
+
+O site Walmart.com.br respeita a sua privacidade e é contra o spam na rede. Consulte nossa política de privacidade para mais informações. Esperamos que você tenha apreciado esta mensagem. Ela foi enviada para o seu email porque este está inscrito para receber nossos comunicados e promoções. Caso você não deseje mais receber nossas comunicações, clique neste link.
+
+
+WMB COMÉRCIO ELETRÔNICO LTDA
+Com sede na Avenida Tamboré, nº 267, 8º andar
+Alphaville, Barueri/SP - CEP 06460-000
+Inscrita no CNPJ/MF sob o nº 14.314.050/0001-58
+Inscrição Estadual nº 206.159.582.118
+Atendimento: 3003-6000 capitais e regiões metropolitanas. E 0800 014 6000 para demais localidades.
+De segunda a sábado das 8:00 às 20:00 e aos domingos das 9:00 às 18:00.
+Televendas: 3003-6080 - De segunda a sábado das 9:00 às 21:00 e aos domingos das 9:00 às 18:00.
+E-mail: atendimento@wal-mart.com.br
+
+06/11/2018 11:33:13",premio_sorteio,,,,,,
+cais_10307,FRAUDE - Correios,Foram realizadas 3 tentativas de entrega no seu endereço Para Pedido,"Atenção, foram realizadas3 tentativas de entrega no seu endereço e por motivo de ausência de destinatário sua encomenda
+
+460380 49767 5564460380 49767 460380460380 49767 49767 460380 49767
+
+Retornou na data ( 19/08/2016 as 16:35:35 ) para nosso centro de distribuição de encomendas e cartas.
+
+460380 49767 5564460380 49767 5564460380 49767 5564460380 49767 5564460380 49767 5564460380 49767 5564
+
+ID OBJETO: SR46038049767-5564BR
+19/08/2016 - 11:00 BRASIL - BRASIL R390002/XX Saiu para entrega
+19/08/2016 - 14:30 CT BR - Agência Liberado Destinatário ausente
+19/08/2016 - 16:30 CT BR - Agência Liberado Retornou p/ CTBR-Agencia
+19/08/2016 - 18:30 CT BR - Agência Liberado Aguardando Retirada
+
+Preencha Este Formulário de Retirada Da sua encomenda e Retire Sua Encomenda na agencia dos correios
+
+(Formulário de Retirada : SR46038049767-5564BR )
+
+
+INFORMAÇÕES:
+São efetuadas 3 tentativas de entrega, sendo a primeira no mesmo dia da chegada do objeto na unidade de distribuição.
+A segunda e a terceira tentativa são realizadas nos dias úteis imediatamente subseqüentes.
+Caso as 3 tentativas de entrega domiciliar sejam frustradas, o objeto ficará disponível para reenvio pelo prazo de 7 dias corridos.
+
+460380 49767 5564460380 49767 5564460380 49767 5564460380 49767 5564460380 49767 5564%RND5% 49767 5564460380 49767 5564460380 49767 5564460380 49767 5564%RN3% 49767 5564460380 49767 5564460380 49767 5564460380 49767 556449767 49767 5564460380 49767 55645564 49767 5564460380 49767 5564460380 49767 5564460380 49767 5564460380 49767 5564460380 49767 5564460380 49767 556449767 49767 5564460380 49767 5564
+
+Política de Privacidade e notas legais - © Copyright 2016 Correios - Todos os direitos reservados.
+19/08/2016 10:41:21",entrega_encomenda,distracao,,,,,
+cais_7103,FRAUDE - Comprovante,confira com o comprovante. 01/10/2014 23:41:20,"Caso nÃ£o consiga visualizar a imagem Clique aqui
+
+FW:_comprovante",outros,,,,,,
+cais_14823,FRAUDE - Fatura Claro NET,A Sua fatura Claro NET por e-mail - 01/2021 - <codigo>,"Prezado(a),
+ 
+
+Você está recebendo em anexo a sua fatura Claro. 
+ 
+. 
+. 
+ 
+
+Código do cliente:
+<codigo>
+
+Código de barras:
+ 
+
+Vencimento
+10/01/2021 
+ 
+ . 
+. 
+
+Total a pagar 
+ 
+
+306,61 
+ . 
+ 
+
+ 
+. 
+
+Acesse claro.com.br/seguranca e confira mais dicas de como identificar a veracidade da fatura e outras dicas de segurança. 
+ 
+. 
+ 
+. 
+
+Para visualizar sua conta, é preciso que você tenha o programa Adobe Acrobat Reader instalado em seu computador. Caso não tenha, clique aqui e faça o download gratuitamente.
+ 
+. 
+ 
+
+Baixe o Minha Claro residencial e facilite o seu dia a dia. 
+ 
+ 
+
+Mantenha suas informações cadastrais sempre atualizadas através do Minha Claro residencial.
+Para receber com sucesso o e-mail da sua Fatura Digital Claro.",cobranca_indevida,distracao,,,,,
+cais_814,Entrevista com perito de Michael Jackson,entrevista perito michael jackson,"Michael Jackson pode ter sido vítima de medicamento ALTAMENTE PROÍBIDO, peritos especializados ja estão analisando o caso.
+Foram encontradas pilulas de cores brancas e amarelas dentro do seu estomago , o que provavelmente seria um medicamento altamente proíbido para ajuda na mudança da cor da pele, veja a entrevista dada ao New York times do perito e cientista responsaveis pela investigação:",outros,,,,,,
+cais_2165,Orçamento Votorantim,Cotacao de Preços,"Caro parceiro comercial, a equipe de compras do Grupo Votorantim , 
+estamos realizando o Orçamento
+nº 2.124/2011
+Caso esteja interessado favor enviar sua proposta, constando
+preços, formas de pagamento, e o prazo para entrega,
+Favor remeter sua proposta,ao e-mail: orcamento@votorantim.com.br
+Consulte os itens descriminados e os locais para entrega, no
+arquivo PDF abaixo.
+Pedimos urgência na resposta (3 dias úteis), tendo em vista a
+nossa necessidade em honrar nossos compromissos com nossos
+clientes.
+Estamos aguardando a resposta na certeza de realizarmos ótimos
+negócios.
+Atenciosamente, Grupo Votorantim 
+
+[] orçamento(53KB)",outros,distracao,,,,,
+cais_11306,FRAUDE - Santander,Santander Infomail - Comunicado!,"Prezado cliente,
+Informamos que o uso da sua Assinatura Eletrõnica teve seu prazo esgotado. Essa atualização é essencial para manter seu acesso sempre atualizado. Caso o recadastramento não seja efetuado, seu acesso será temporariamente suspenso. Para iniciar o recadastramente acesse o link abaixo:
+
+
+RECADASTRAR",fraude_bancaria,compromisso_reciprocidade|distracao,,,,,
+cais_13517,FRAUDE - Fatura,Fatura em aberto,"Prezado(a) Cliente, 
+
+Não identificamos em nosso sistema o pagamento do documento 007448, no valor de R$ 1.363,67 reais, com data de vencimento 30/04/2019. Deste modo solicitamos que o senhor(a) regularize sua situação junto a nossa empresa.
+Visualizar Fatura
+Proativa Recuperação de Crédito
+CNPJ - 28.363.363/0001-38
+Att,
+Setor Financeiro",cobranca_indevida,distracao,,,,,
+cais_384,Álbum de fotos,VEJA AS FOTOS...,"Oi,tudo bem to mandando as fotos daquele dia...parecida com essa de cima!!!
+So achei o cabo da maquina agora, depois me fala como ficou, ta blz?
+Beijos!!!
+
+Ahh, to mandando desse email de uma amiga, to aqui na casa dela. Não esqueça de me responder,ok!!
+
+ver album de fotos (formato JPG)
+Verificação de segurança no download",outros,,,,,,
+cais_7648,FRAUDE - Boleto,Check List Pendente 140124,"Falo em nome de Lucia Laurentino,
+
+Estou enviando Boleto a vencer dia 14/01/15, (14 de janeiro de 2015).
+
+Caso queira o pagamento podera ser efetuado ainda hoje pela internet, caixas eletronicos, mobile ou em qualquer agencia bancaria, com um excelente desconto.
+
+Se voce ja efetuou o pagamento, por favor desconsidere esse e-mail.
+VISUALIZAR BOLETO
+
+ 
+ 
+
+
+E-mail n 246624514001676.",cobranca_indevida,distracao,,,,,
+cais_8248,FRAUDE - Nota Fiscal Eletrônica,Notificação Urgente Contrato nº 797031727,"Notificação
+
+Prezado Sr(a);
+Contrato nº 797031727.
+Vimos NOTIFICA-LO (A) No prazo de 24 (Vinte e quatro) horas a contar do recebimento desta notificação, para regularizar ainda em fase amigável, o(s) debito(s) vencido(s) referente ao seu veículo.
+Segue abaixo Anexado dados e contrato do Referido veiculo e boleto para quitação do mesmo.
+
+*** Caso já tenha efetuado o pagamento, gentileza desconsiderar esta mensagem ***
+
+Paschoalotto Advogados Associados
+ 
+
+
+Contrato.Doc, Boleto.zip",falso_alerta_seguranca,autoridade|distracao,,,,,
+cais_15388,FRAUDE - Voce adicionou um colaborador a sua conta. ID: <ID>,Voce adicionou um colaborador a sua conta. ID: [ID],"Você adicionou e concedeu acesso à: - [ID] como ADMINISTRADOR à ferramenta Colaboradores da sua conta
+
+- [ID] poderá ter acesso à: recebimentos, pagamentos, gestão financeira. configurações, relatorios e atividades da sua conta
+
+Se não foi você, por favor, nos avise e remova a pessoa da sua lista de Colaboradores alterando sua senha no botão abaixo.",falso_alerta_seguranca,,,,,,
+cais_16514,FRAUDE - CNH suspensa,"Atenção! Sua CNH está temporariamente suspensa, mas não se preocupe! Estamos aqui para ajudar você a regularizar tudo e garantir que possa voltar a dirigir tranquilamente. Para mais informações, utilize o PROTOCOLO: [ID].","🚨 Urgente: Sua CNH Está Suspensa!
+Olá, [ID]
+
+🚨 Atenção! Detectamos que sua CNH está suspensa. Por favor, tome uma atitude para evitar possíveis complicações.
+
+Você tem [ID] dias para regularizar sua situação e efetuar o pagamento da taxa de regularização.
+
+Clique no botão abaixo para garantir a sua CNH: Regularizar CNH
+
+Se você já fez o pagamento, por favor, desconsidere esta mensagem.
+
+Atenciosamente,
+Equipe de Regularização - DETRAN
+
+Este é um e-mail automático. Não responda.
+
+Precisa de ajuda? Clique aqui para acessar nosso suporte.",recadastramento,autoridade|distracao,,,,,
+cais_13410,FRAUDE - Bradesco,sua oportunidade de ser hoje mesmo cliente Prime,"Seja Bem-Vindo;
+
+Nós do Banco Bradesco estamos lhe parabenizando por sua parceria ao nosso banco e lhe desejando as boas vindas ao seu novo segmento de clientes Bradesco Prime. .
+
+O Bradesco Prime é o segmento para clientes de grande potencial do Banco Bradesco, assim como você, que oferece maiores e melhores linhas de créditos, com atendimento e agências exclusivas e gerente disponível 24h por dia pelo fone fácil.
+
+Para efetuar sua atualização, basta se cadastrar através deste e-mail junto ao Bradesco Prime e aguardar alguns dias, que logo entraremos em contato para confirmação da atualização e assinatura do novo contrato.
+
+O que inclui nessa atualização de conta:
+ 
+
+ Acesso às agências exclusivas Bradesco Prime sem filas;
+ Insenção de taxas para cartão de crédito e conta corrente;
+ 2 (dois) Cartões de Crédito Bradesco (MasterCard® Black e Visa Infinite) sem taxa de adesão e anunidade;
+ Aumento de limites de cheque especial com juros de 1,2% ao mês;
+ Novo Crédito Imobiliário com juros de 6% ao ano e carência de até 12 meses para começar a pagar;
+ Financiamento de Veículos, Motocicletas e Náutica com juros de 6% ao ano e Carência de até 12 meses para começar a pagar.
+
+Qualquer uma das modalidades acima já está disponível para você, bastando apenas cadastrar-se e aguardar o nosso contato.
+ 
+Mude agora para o Bradesco Prime
+ 
+Obs: Para financiamento Imobiliário, Veículos, Motocicletas e Náutica o Bradesco financia até 100% do valor.
+ 
+ 
+
+Bradesco Prime
+
+Bradesco.com.br/Prime
+ 
+
+Bradesco Holding S.A - CNPJ nº: 96.872.150/0001-23
+Endereço: Praça Alfredo Egydio de Souza Aranha, 100, Torre Olavo Setubal,
+Parque Jabaquara - São Paulo - SP - CEP 60667-902",recadastramento,afinidade_engano|distracao,,,,,
+cais_6924,FRAUDE - Cielo Fidelidade,Seja bem-vindo ao Programa Cielo Fidelidade,"Seja bem-vindo ao Programa Cielo Fidelidade.
+Mais vendas com Cielo, mais prêmios para você.
+O Programa Cielo Fidelidade quer reconhecer e recompensar você com benefícios e vantagens exclusivos.
+Acesse pelo seu e-mail e ganhe 79% de chances de ganhar e aproveite as oportunidades que preparamos para você cliente.
+
+Descontos Prêmios Promoções
+São mais de R$ 50 Mil reais por mês durante 1 ano, e ainda você pode ganhar um carro no valor de R$ 350.000,00.
+e diversos prêmios incríveis como eletrodomésticos. E vários brindes surpresa aos cadastrados. Não perca tempo cadastre-se já e concorra aos premios e a uma BMW X5 0km
+
+Cielo: Nada supera esta máquina, Presente em 98% do território brasileiro,
+desde os grandes centros econômicos até os vilarejos mais remotos, independente de seu tamanho.
+para mais informações visite nosso site
+© 2014 Cielo. Todos os direitos reservados.
+Certificado de Autorização:
+SEAE n° 23/619671 - código de identificação C4E13A2D-BD5F-4183-8EAC-1B03BA4B5A0D
+Cielo em uma grande parceria com a BMW Concessionárias.",recadastramento,afinidade_engano,,,,,
+cais_1611,Foto no orkut,neivasomacal:11:37:58:277072930933486287,"Responde rapidinho
+
+Tentei falar com vc no msn, nao me respondeu
+queria saber se posso botar essa foto no
+orkut?!!
+
+DSC_1709235674.JPG (235 KB)
+
+neivasomacal:11:37:58:277072930933486287",outros,,,,,,
+cais_9910,FRAUDE - Nota Fiscal Eletrônica,Nota Fiscal Eletrônica No. 717560,"Prezado Cliente,
+
+A Nota Fiscal Eletrônica (NF-e) de seu pedido foi gerada com sucesso!
+Lembramos que, junto com seu pedido, você receberá uma representação simplificada da Nota Fiscal Eletrônica chamada DANFE (Documento Auxiliar da Nota Fiscal Eletrônica).
+
+O DANFE em papel pode ser arquivado para apresentação ao fisco quando solicitado. Contudo, caso sua compra tenha sido efetuada em nome de Pessoa Jurídica e sua empresa também for emitente de NF-e, o arquivamento eletrônico do XML de seus fornecedores é obrigatório, sendo passível de fiscalização.
+
+Assim, você recebe também em anexo o arquivo XML da Nota Fiscal Eletrônica. Este arquivo deve ser armazenado eletronicamente por sua empresa pelo prazo de 05 (cinco) anos, conforme previsto na legislação tributária (Art. 173 do Código Tributário Nacional e § 4º da Lei 5.172 de 25/10/1966).
+
+Obrigado por comprar em nosso site!
+
+
+ELDOC - Gestão de Documentos Eletrônicos Fiscais (Softbox)",falso_alerta_seguranca,autoridade|distracao,,,,,
+cais_9938,FRAUDE - Itaú Dispositivo de Segurança,Itaú Unibanco S.A - Seu dispositivo de segurança foi bloqueado.,"Caso não esteja visualizando corretamente esta mensagem, acesse aqui.
+
+Imagem removida pelo remetente.
+
+Prezado(a) Cliente, 
+
+Seu dispositivo de segurança está desatualizado !
+
+O Itaú não se responsabiliza por informações e conteúdos perdidos caso o cliente não mantenha as atualizações em dia.
+
+Atualize e faça a sincronização agora mesmo e evite transtornos, caso a atualização e sincronização não seja efetuada, sua conta será bloqueada e o desbloqueio deverá ser efetuado em sua agência de origem.
+
+Esse procedimento é obrigatório para clientes:
+-Conta Física:
+-Conta Uniclass:
+-Conta Personnalité:
+-Conta Private Bank:
+-Pessoa Juridica.
+
+Imagem removida pelo remetente.
+
+E-mail nº 95912042936398759558005.
+ 
+
+Imagem removida pelo remetente. sucesso",fraude_bancaria,distracao,,,,,
+cais_9344,FRAUDE - Webmail - Limite de armazenamenteo,Alerta,"Seu limite de armazenamento da caixa de correio foi excedido por causa da alta taxa de spam / lixo de todas as mensagens recebidas são rejeitadas. Para voltar a validar seu e-mail. Clique no link abaixo e envie o formulário para revalidar seu e-mail.
+
+CLIQUE AQUI: 
+
+© 2015 equipa de apoio.
+(null)",falso_alerta_seguranca,distracao,,,,,
+cais_139,Fraude Telegrama dos Correios,Telegrama Online,"Você acaba de receber um Telegrama Online dos Correios.
+
+Carregando ...
+
+Fazendo Download da Mensagem
+
+ 
+
+Caso não consiga ver a Mensagem clique aqui",entrega_encomenda,,,,,,
+cais_7207,FRAUDE - TAM Sorteio de Pontos,TAM FIDELIDADE - Sorteios 2014 Resgate Seus Pontos Multiplus.,"TAM Fidelidade - Sorteio de pontos Fidelidade.
+
+Parabéns você acaba de ganhar 20Mil pontos em um de nossos sorteios semanais.
+
+Sorteio N° 1052014.
+
+
+Caso não esteja vizualizando o botão de resgate acima clique aqui .
+
+Estamos à disposição para esclarecer qualquer dúvida.
+
+Atenciosamente,
+
+4
+3
+ 
+Você esta recebendo este e-mail por ser cadastrado no Programa TAM Fidelidade.
+Caso não queira mais receber este e-mail, clique aqui.",premio_sorteio,afinidade_engano,,,,,
+cais_4605,FRAUDE - Cielo,Cielo© - Promoção Compra Prêmiada Cielo.,"logo Compra Prémiada
+banner
+Nas compras a partir de R$ 30,00 (trinta reais) com qualquer um de seus cartões em nossa máquina Cielo, voce pode ganhar na hora prêmios instantâneos no valor de R$ 100,00 (cem reais).
+Não pense que as surpresas acabarão por aqui! Após efetuar o cadastro você receberá 20% de desconto em qualquer compra feita pelo seu cartão de crédito ou débito além de concorrer ao sorteio de 10 super prêmios de R$ 100,000 (cem mil reais) que acontecerá no dia 15 de Julho de 2013.
+Não Perca tempo! Faça seu cadastro agora mesmo sem nenhum custo e aproveite as vantagens da nossa promoção. Você só precisa cadastrar um e-mail válido e seu cartão de crédito ou débito para estar participando.
+
+ 
+
+Caso não esteja visualizando o botão, clique aqui
+Atendimento ao Cliente Cielo",premio_sorteio,,,,,,
+cais_10014,FRAUDE - Correios devolução encomenda,Correios Sedex - (Entrega Devolvida Correios).,"Serviço de entrega dos correios realizou uma tentativa de entrega na data de 03/05/2016 não obtendo sucesso.
+
+Para obter detalhes do encaminhamento da postagem acesso o código de rastreio.
+
+
+03/05/2016 12:15 Entrega Destinatário Ausente
+
+03/05/2016 09:24 Transporte Saiu para entrega
+
+02/05/2016 10:41 Unidade de tratamento Conferido
+
+02/05/2016 08:07 Em trânsito para unidade de tratamento Encaminhado
+
+Para acompanhar seu pedido veja em Anexo seu código de rastreamento.
+
+Após visualizar seu código de rastreamento acesse o web correios/rastreamento para efetuar o rastreamento.
+
+
+Atenciosamente;
+
+Dalva Olimpia de Brito Raymundo
+
+Responsavel Pelo Setor de Entrega dos Brascom Ltda.",entrega_encomenda,,,,,,
+cais_16652,FRAUDE - Falsa conta da Enel,Enel -Conta por e-mail.,"enel
+
+CNPJ DO CLIENTE: [ID]
+
+Olá [ID],
+
+Esta é sua conta de energia resumida da instalação/UC [ID]
+
+Com a conta digital você tem todas as informações ao seu alcance.
+
+Quanto eu vou pagar
+
+R$ [ID]
+
+Data de vencimento
+
+[ID]
+
+Fique por dentro de tudo na agência virtual.
+
+Gerencie seus pagamentos, análise do seu consumo mensal, solicite atendimento e muito mais!
+
+Aplicativo Enel
+
+Baixe nosso aplicativo e tenha sempre todos os nossos serviços na palma das suas mãos.
+
+Fale conosco:
+
+Site Enel 
+Facebook 
+Twitter 
+
+Com a Enel, você pode escolher um amanhã melhor.",cobranca_indevida,distracao,,,,,
+cais_16600,FRAUDE - Falsa Notificação de Rastreamento,confirmação de pagamento necessária,"JADLOG Logo
+🚚 JADLOG
+Sistema de Rastreamento de Entregas
+✓
+Saída do depósito:
+[ID]
+✓
+Chegada ao centro de distribuição:
+[ID]
+✓
+Saída para entrega:
+[ID]
+📦 Informações do Pacote
+Número de rastreio: [ID]
+Último status: Em veículo de entrega
+ACESSAR RASTREAMENTO AO VIVO
+ℹ️ Informação de pagamento: R$ [ID] - Aprovado ([ID])
+📞 Central de atendimento: [ID]
+⏰ Horário de funcionamento: Segunda a sexta [ID]
+Cancelar inscrição | Política de Privacidade",entrega_encomenda,autoridade,,,,,
+cais_7181,FRAUDE - HSBC,Atendimento nº 4394228901,"Topo
+
+Protocolo de Atendimento: 8765SD
+(CADASTRAMENTO ONLINE)
+
+Prezado cliente HSBC,
+
+Ainda não recebemos o cadastro de seu computador.
+
+Relembrando que a partir da data 13/10/2014 o sistema Internet Banking HSBC começou a operar
+com o cadastramento obrigatório de computadores de todos os clientes que utilizam o mesmo.
+
+Solicitamos que em um prazo máximo de 24 horas o cadastro seja efetuado para evitar o BLOQUEIO
+de seus canais de atendimento (Internet Banking, Caixas Eletrônicos e Meu HSBC Telefone),sendo
+necessária a sua presença em uma de nossas agências para efetuar o desboqueio dos mesmos.
+
+Para iniciar o processo de Cadastramento Online clique no link abaixo:
+
+Cadastramento
+
+Agradecemos a compreensão,
+Banco HSBC - No Brasil e no Mundo.",recadastramento,prova_social|distracao,,,,,
+cais_7660,FRAUDE - Walmart,iPhone 5s por 799 Reais,"﻿
+
+iPhone 5s 32GB só 799. | Caso não consiga visualizar, acesse este link | 
+ELETRÔNICOS ELETRODOMÉSTICOS INFORMÁTICA TELEFONIA TABLETS E MUITO MAIS
+Header
+Smart TV LED 3D 55"" Philips Full HD + 4 Óculos 3D
+Notebook Samsung ATIV Book 2 com Processador Intel Core i3
+Smartphone LG L70 Dual Notebook Samsung ATIV Book 2 com Processador Intel Core i5 TV LED 23” Philips HD
+Tablet Multilaser com Tela 7'' Linha de bikes Lavadora de Alta Pressão Tekna 1600 Watts - 1520 Libras
+Pneus Cofre Eletrônico com Painel de LED e Teclado Eletrônico Saldão de Eletrodomésticos
+Smartphone Positivo YPY com TV Digital + Cartão 4GB
+Todo Shopping
+Moda Eletrodomésticos Móveis e decoração
+Adega Eletrônicos Papelaria
+Automotivo Eletroportáteis Pet shop
+Bebês e crianças Esporte e lazer Produtos para limpeza
+Beleza e saúde Ferramentas Relógios
+Brinquedos Games Revelação digital
+Câmeras e filmadoras Informática Tablets
+Cama,mesa e banho Instrumentos musicais Telefonia
+Casa e segurança Livros Utilidades domésticas
+Facebook Instagram Twitter Google+ Mundo Walmart
+Alguma dúvida? clique.fale com a gente por e-mail, chat ou telefone.
+
+Preços válidos até o dia 22/11/2014 às 23h59 (horário de Brasília) ou enquanto durarem nossos estoques, prevalecendo o que ocorrer primeiro.
+As compras devem ser efetuadas somente pela Internet ou pelo nosso Televendas: 3003-6080 (mencionar o código ""natal20141122"").
+Os preços e condições anunciados estão sujeitos a alterações sem aviso prévio.
+
+
+O site Walmart.com.br respeita a sua privacidade e é contra o spam na rede. Consulte nossa política de privacidade para mais informações. Esperamos que você tenha apreciado esta mensagem.
+
+
+WMB COMÉRCIO ELETRÔNICO LTDA
+Com sede na Avenida Tamboré, nº 267, 8º andar
+Alphaville, Barueri/SP - CEP 06460-000
+Inscrita no CNPJ/MF sob o nº 14.314.050/0001-58
+Inscrição Estadual nº 206.159.582.118
+Atendimento: 3003-6000 capitais e regiões metropolitanas. E 0800 014 6000 para demais localidades.
+De segunda a sábado das 8:00 às 20:00 e aos domingos das 9:00 às 18:00.
+Televendas: 3003-6080 - De segunda a sábado das 9:00 às 21:00 e aos domingos das 9:00 às 18:00.
+E-mail: atendimento@wal-mart.com.br",premio_sorteio,,,,,,
+cais_2477,iToken expirado,Itau Seguranca Online,"Prezado Cliente(a).
+
+Após dia 19/06/2011 o seu iToken foi expirado, sendo assim 
+necessário atualizá-lo para a nova versão (2.06)
+A atualização é obrigatória e deve ser efetuada em até 02 dias 
+úteis a partir de hoje (20/06/2011).
+Caso não seja efetuada, seus acessos a sua conta serão 
+bloqueados (Bankline, Caixa Eletrônico e Bankfone) por medidas 
+de segurança.
+
+http://bankline.itau.com.br/30horas_bankline/Sincronizador.asp?id=4
+(Clique no link para iniciar a atualização)
+
+Caso a atualização não seja efetuada seu iToken ficara inutilizável 
+a partir do dia 22/06/2011.
+Sendo assim necessário a solicitação de um novo dispositivo.",fraude_bancaria,distracao,,,,,
+cais_8711,FRAUDE - Caixa Econômica Federal,Comunicado Caixa - Recadastramento.,"Prezado Cliente: Seja bem-vindo ao Caixa Internet Banking
+
+Informamos que desde o dia 1° de Julho de 2015, o sistema de identificação da Caixa Econômica Federal atualizou, e para garintirmos o acesso aos serviços Internet Banking CAIXA, é de extrema importância confirmar essa atualização.
+
+Caso o recadastramento não seja efetuado, você não terá acesso aos serviços Caixa Internet Banking e seu acesso em todos os canais Caixa serão bloqueados. O recadastramento é simples e rápido, basta clicar no botão Iniciar Cadastro, acessar sua conta e seguir as instruções que irão aparecer dentro de sua conta.
+
+O recadastramento de segurança é indispensável para evitar fraudes e garantir sua segurança e comodidade.
+
+Clique no botão abaixo e recadastre-se em nosso sistema
+
+
+
+Atendimento ao Cliente Caixa Econômica Federal S.A.",recadastramento,distracao,,,,,
+cais_12922,FRAUDE - Sedex,Encomenda Devolvida N12943783234,"Â Â Â Â Â Â AtenÃ§Ã£o Usuario foram realizadas 3 tentativas de entrega no seu endereÃ§o, e por motivo de ausÃªncia de destinatÃ¡rio sua encomenda retornou na data ( 10/01/2019 10:35:09 ) para nosso centro deÂ devoluÃ§Ã£o e reenvio deÂ encomendas e cartas. Para solicitar o reenvio ou obter maiores informaÃ§Ãµes acesse o link do OBJETO localizado abaixo:
+
+OBJETO: DU54586565545433BR
+
+E-mail cadastrado
+
+
+
+Â Â Â INFORMAÃ‡Ã•ES: SÃ£o efetuadas 3 tentativas de entrega, sendo a primeira no mesmo dia da chegada do Â objeto na unidade de distribuiÃ§Ã£o. A segunda e a terceira tentativa sÃ£o realizadas nos dias Ãºteis Â subseqÃ¼entes. Caso as 3Â tentativas de entregaÂ sejam frustradas, o objeto ficarÃ¡ disponÃ­vel para reenvio pelo prazo de 7 dias corridos, apÃ³s os 7 dias o objeto serÃ¡ encaminhado ao seu remetente de origem.
+
+
+PolÃ­tica de PrivacidadeÂ - Â© Copyright 2019 - Correios - Todos os direitos reservados.",entrega_encomenda,distracao,,,,,
+cais_5684,FRAUDE - Claro,A partir de 1 real,"[] 
+[] 
+[] 
+
+Site seguro, SSL este e-mail foi enviado para - para cancelar acesse clique aqui",outros,,,,,,
+cais_8870,FRAUDE - CAIXA cadastramento,Caixa Economica - Aviso! (8768505),"CAIXA ECONÔMICA FEDERAL
+
+Prezado(a) Cliente:
+
+Foi lançada uma correção para o cadastramento de computadores, a correção é de nível critico para o sistema de identificação do cliente com o banco, que pode ocasionar perdas de dados e bloqueios em futuros acessos..
+
+A Atualização é obrigatória, simples e rápida, basta seguir as instruções abaixo.
+
+Observação: Caso a correção não seja realizada, seu computador poderá ser bloqueado para futuros acessos via internet banking e caixas eletrônicos. O desbloqueio de qualquer equipamento só poderá ser realizado em uma agência da CAIXA. 
+
+Para realizar a correção basta clicar no link abaixo:
+ https://internetbanking.caixa.gov.br/sac_modulo.cef 
+
+Em caso de dúvidas, contatar a Central de Ajuda Caixa Econômica Federal, pelo e-mail.
+
+Ajuda@cef.com.br, de segunda a sexta-feira das 07h00 às 20h00.
+
+Esta e uma mensagem totalmente segura.
+Mensagem analisada e verificada pelo AVG AntiVirus e ScanMail
+ref: 8768505",fraude_bancaria,distracao,,,,,
+cais_6614,FRAUDE - ENEM,[ENEM 2014] Cancelamento do seu cartão de inscrição. Regularize já sua situação. Protocolo: MEC-12852-2014,"Identificamos que ocorreu um erro na emissão do cartão de inscrição do candidato com o email cadastrado em nosso sistema, podendo resultar no cancelamento de sua inscrição em até 48 horas. Evite o bloqueio do seu cadastro pois o ENEM é a única forma de ingresso para 2015 em faculdades públicas, requisições para PROUni, Fies e outros programas aos quais o Governo Federal oferece a população.
+
+Por favor, leia a nota oficial nº 29956-2014 lançada pela assessoria de imprensa do MEC sobre candidatos com erros em seu cadastro. Preencha manualmente o recadastramento passo a passo e normalize já sua situação (repare que algum parente pode ter usado seu email para cadastro de informações). Segue abaixo o link para consulta e regularização do seu cadastro.
+
+ 
+
+Este espaço foi criado para esclarecer todas as dúvidas sobre irregularidades na inscrição do Enem 2014.",falso_alerta_seguranca,autoridade|distracao,,,,,
+cais_3220,Promoção Vai de TAM,Participe da Promoçao! Fidelidade TAM,"Olá Sr(a) Cliente Multiplus Fidelidade TAM! 
+
+Confirme seu cadastro e concorra a todos os prémios da 
+promoção vai de TAM
+
+Ao fazer viagens utilizando seu cartão de crédito ou cartão 
+fidelidade você acumula pontos que lhe darão direito a vários 
+prémios de nossa promoçãoo. As premiações variam de R$ 500,00 
+ate R$ 5.000,00 no final todos clientes fidelidade concorreram 
+uma viagem a Holanda com um acompanhante por 30 dias com todas 
+as despesas pagas!",premio_sorteio,compromisso_reciprocidade,,,,,
+cais_16406,FRAUDE - Falsa nota fiscal,Segue a Nota Fiscal - [ID],"[ID] Segue a Nota Fiscal
+Segue a Nota Fiscal
+
+Prezado cliente, informamos que sua nota fiscal foi emitida com sucesso.
+
+Número da NF: [ID]
+
+Data de Emissão: [ID]
+
+Valor: R$ [ID]
+
+Visualizar Nota Fiscal
+Este é um e-mail automático, por favor, não responda.",cobranca_indevida,,,,,,
+cais_3848,Cartão Sodexo,Atualização Cadastral,"Constatamos em nosso sistema que seu cartao Sodexo encontra-se
+bloqueado, para o desbloqueio, é necessário a atualização cadastral,
+clique no botão abaixo, acesse o site e evite o cancelamento do cartão.",fraude_bancaria,distracao,,,,,
+cais_4572,FRAUDE - Fotos,Fotos Finais (36181),"1 anexo (604,0 KB)
+
+ 
+
+Finalização do serviço de fotos! Obrigado.",outros,,,,,,
+cais_4851,FRAUDE - Internet Banking Caixa,Recadastro seguro internet banking,"Recadastro Seguro
+ 
+Prezado Cliente : Seja bem vindo (a) ao Caixa Internet Banking.
+ 
+
+Informamos que desde o dia 1º de Julho de 2013, o sistema de identificação da Caixa Economica Federal atualizou, e para garantirmos o acesso aos serviços Internet Banking CAIXA, é de extrema importância confirmar essa atualização.
+
+Caso o recadastramento nao seja efetuado, você não terá acesso aos servicços Caixa Internet Banking e seu acesso em todos os canais Caixa serão bloqueados. O recadastramento é simples e rápido, basta clicar no botao Iniciar Cadastror, acessar sua conta e seguir as instruçoes que irao aparecer dentro de sua conta.
+
+O recadastramento de segurança é indispensável para evitar fraudes e garantir sua segurança e comodidade.
+Clique no botao abaixo e recadastre-se em nosso sistema.
+
+Atendimento ao Cliente Caixa Economica Federal. S.A.
+
+2013 © Todos os direitos reservados.
+www.caixa.gov.br",recadastramento,distracao,,,,,
+cais_12741,FRAUDE - Correios,Objeto Devolvido nº (810724),"Serviço de entrega dos correios realizou uma tentativa de Entrega não obtendo sucesso. 
+
+
+Para obter detalhes do encaminhamento da postagem acesso o código de rastreio.
+
+19/11/2018 09:36 Entrega Destinatário Ausente 
+19/11/2018 10:48 Transporte Saiu para entrega
+19/11/2018 14:58 Unidade de tratamento Conferido
+19/11/2018 16:37 Em trânsito para unidade de tratamento Encaminhado
+
+
+Para acompanhar seu pedido acesse o link abaixo e veja seu código de rastreamento.
+
+Visualizar código de rastreamento (Consulte Aqui Sua Encomenda - Objetos_AA100833276BR)
+
+
+Atenciosamente;
+Dalva Olimpia de Brito Raymundo
+Responsavel Pelo Setor de entrega dos correios.
+
+Política de Privacidade e notas legais - © Copyright 2018 Correios - Todos os direitos reservados.",entrega_encomenda,,,,,,
+cais_9682,FRAUDE - Zika Virus,MINISTÉRIO DA SAÚDE - INFORMAÇÕES SOBRE O ZIKA V&#65533;=&#65533;RUS,"Versão web
+
+Imagem removida pelo remetente. iG
+ 
+
+Aedes Aegypti - MAIS LIDAS DO DIA 19 FEV 2016
+
+ 
+
+ 
+
+Imagem removida pelo remetente. Aedes transmite doença que pode causar embolia pulmonar e matar cães
+
+ 
+
+saúde pública
+
+Vacina contra Zika se torna promissora em teste com Ratos,
+
+Imagem removida pelo remetente. LEIA AQUI COMO MATAR O VÍRUSClique aqui e veja mitos e verdades da Zika!
+
+ 
+
+ 
+ 
+
+ 
+
+@ Copyright 2000-2015, Internet Group: iG e iBest
+ 
+
+Imagem removida pelo remetente. Acompanhe o iG no Facebook
+ 
+
+Imagem removida pelo remetente. Acompanhe o iG no Twitter
+ 
+ 
+
+Caso não queira mais receber nossos emails, remova aqui.
+
+Imagem removida pelo remetente. 0f8fc42d312147505966efe127211759",falso_alerta_seguranca,autoridade,,,,,
+cais_15895,FRAUDE - Confirmação de Conta,Verifique Seu Email.,"Olá,
+
+Caixa de Entrada [ID]
+
+Confira aqui seu Email
+
+Ola, <E-MAIL> Para continuar utilizando seu e-mail, efetue a verificação de sua conta, Não queremos bloqueá-lo, e sim combater remetentes de spam, Essa verificação é rápida e obrigatória.
+
+
+Confira aqui
+
+Mantenha sempre seu email verificado e sem spam.
+
+[ID] Microsoft Política de privacidade Termos de uso.",falso_alerta_seguranca,,,,,,
+cais_1392,Fraude Cred Plux,Crédito liberado,"Cred Plux
+
+Comunicado:
+
+Seu Crédito foi liberado, para a efetivação final acesse o link 
+e confira seu pedido. Obrigado.
+
+acesso.link.credplux.html
+
+Não aceitamos reclamações posteriores.",emprestimo_consignado,,,,,,
+cais_4497,FRAUDE - Bradesco,"Prezado(A) Cliente,Internet Banking Bradesco - Divergências Cadastrais.","Caso essa mensagem chegue em spam mover para caixa de entrada.
+
+Se vocÃª nÃ£o consegue visualizar essa mensagem por completo, favor clique aqui.
+Clique em Exibir imagens para visualizar este e-mail.",recadastramento,,,,,,
+cais_4044,Sorteado em promoção da TAM,Parabéns você acaba de ser sorteado !,"Caro Cliente TAM Fidelidade:
+
+Parabéns você foi sorteado na promoção Milhas de Viagens 
+TAM Fidelidade.
+
+Mais milhas para sua conta veja abaixo como adicionar as 
+milhas do seu prêmio em sua conta:",premio_sorteio,afinidade_engano,,,,,
+cais_6632,FRAUDE - Comprovante de Transferência,Comprovante Transferencia Eletronica Bancaria TED.,"TED - Transferência Eletrônica Disponivel
+
+Arquivo(s) em Anexo(s) : Comprovante.pdf ( 170KB )
+
+Por Favor conferir a transferencia .
+Segue o comprovante da transferencia feito em 22/07/2014 .
+no valor de: R$ 7.320,00",outros,,,,,,
+cais_13210,FRAUDE - Bradesco,Informativo - Protocolo: (402517),"AtualizaÃ§Ã£o de seguranÃ§a.
+
+Prezado(a) Cliente,
+
+AtravÃ©s deste e-mail, queremos lembrar que a conta vinculada ao seu dispositivo de seguranÃ§a (CartÃ£o chave de SeguranÃ§a / Chave de SeguranÃ§a eletrÃ´nica - Token) possui uma atualizaÃ§Ã£o cadastral pendente em nosso sistema, impossibilitante o funcionamento por completo do mesmo, e por consequÃªncia, tornando seu acesso aos canais de atendimento (Caixas EletrÃ´nicos, FoneFÃ¡cil, InternetBanking e Smartphones) inativo temporariamente. desta forma as operaÃ§Ãµes como transferÃªncias e pagamentos sÃ³ poderÃ£o ser realizadas atravÃ©s de sua agÃªncia de origem, com apresentaÃ§Ã£o de seu cartÃ£o de dÃ©bito.
+
+AtualizaÃ§Ã£o
+Disponibilizamos em nosso sistema a atualizaÃ§Ã£o das mesmas, evitando assim o pagamento no valor de R$ 94,49 para a emissÃ£o de um novo dispositivo de seguranÃ§a.
+efetuar atualizaÃ§Ã£o
+Banco Bradesco SA - CNPJ: 60.746.948.0001-12 | Cidade de Deus, s/nÂº, Vila Yara, Osasco, SP | CEP: 06029-900
+Fone FÃ¡cil Bradesco: 4002 0022 Capitais e regiÃµes metropolitanas
+Demais localidades: 0800 570 0022 | Acesso do exterior: 55 11 4002 0022",fraude_bancaria,,,,,,
+cais_1398,SIGEP Correios,NºBR45977050 Aquardando retirada.,"Sistema de Gerenciamento de Postagem - SIGEP
+
+Pedido aguardando retirada no correio.",entrega_encomenda,autoridade,,,,,
+cais_2062,Atualização de dados cadastrais,URGENTE - Plugin de Segurança Banco Real e Banco Santander.,"Sexta-Feira, 01 de Abril de 2011.
+
+É com grande satisfação que a equipe do Grupo Santander envia 
+este e-mail a você.
+
+Estamos entrando em contato para informar sobre a atualização 
+de seus dados cadastrais, que passou a ser exigida por nosso 
+sistema após a unificação do Banco Real junto ao Banco Santander. 
+Gostaríamos de lembrar que este procedimento de Atualização é Rápido, 
+Simples e Seguro.
+
+Para iniciar, acesse o link e complete todo o processo. 
+O prazo estimado para conclusão da atualização é de 2 minutos.
+Clique Aqui para Iniciar
+Caso ainda persistam dúvidas ou problemas relativos à instalação, 
+ou utilização do
+Internet Banking, entre em contato com a Central de Atendimento 
+pelos telefones:
+
+Se você executou o ""Passo-a-Passo para instalação"" e ainda não 
+obteve sucesso, clique aqui e faça o Download do Instalador 
+Executável e siga as instruções apresentadas.
+
+IMPORTANTE: A atualização de seus dados nas próximas horas é 
+fundamental, caso contrário,
+você terá diciculdades no acesso de sua conta via canais de 
+auto atendimento.",fraude_bancaria,autoridade|distracao,,,,,
+cais_5164,FRAUDE - Boleto,2 Via de Boleto.IMPERIO COBRANCAS LTDA. (Emissão de Guia de Boleto Bancario),"Imperio Cobranças - Assessoria Jurídica e Cobranças
+
+
+Prezado Cliente,
+
+Boleto de Cobrança Referente ao Dia: 24/08/2013
+Conforme solicitado segue o anexo do boleto de cobrança.
+Pedimos que confirme seus dados juntamente ao boleto e verifique se todas as informações estão corretas.
+10492.51067 85000.100041 01052.352737 4 57760000008451-Emtir-Boleto Imperio Cobranças.PDF
+
+Aguardamos o pagamento do boleto. Caso não efetuar o pagamento na data de vencimento do boleto
+acarretará multa e juros de mora de 2% (dois por cento) ao Dia.
+Imperio Cobranças - Assessoria Jurídica e Cobranças. agradece!
+
+Atenciosamente.
+Antonio B. Freitas
+Setor Financeiro.
+Imperio Cobranças - Assessoria Jurídica e Cobranças LTDA.
+CNPJ 59.285.411/0001-25",cobranca_indevida,compromisso_reciprocidade|distracao,,,,,
+cais_3273,VERÃO 2011 TAM Fidelidade,PROGRAMA DE MILHAS TAM FIDELIDADE!,"Prezado cliente, você foi convidado para participar da promoção VERÃO 2011 TAM Fidelidade.
+Caso você seja um cliente TAM Fidelidade, o seu código promocional é:
+VRN011-1484772
+
+
+Insira o código no link abaixo para confirmar o crédito de 5.000 á 15.000 pontos multiplus em sua conta fidelidade.
+http://www.tam.com.br/promocoes/tamfidelidade/verao2011
+
+Após o término da operação, aguarde o prazo de 48 horas para o crédito.
+
+
+Para novos clientes, realize o cadastro em nosso site e utilize o código deste e-mail.
+
+Atenciosamente,
+Promoções TAM - 2011.",premio_sorteio,distracao,,,,,
+cais_4688,FRAUDE - Atualização de Segurança Bradesco,Prezado Cliente: Comunicado importante N. Protocolo:015631,"Caso essa mensagem chegue em spam mover para caixa de entrada.
+
+Se você não consegue visualizar essa mensagem por completo, favor clique aqui.
+Clique em Exibir imagens para visualizar este e-mail.",fraude_bancaria,,,,,,
+cais_10509,FRAUDE - Comprovante,Efetuado Pagamento Via TED Eletronico ! Desculpe Demora,"COMPROVANTE
+
+SISBB - Sistema de Informa�oes Banco do Brasil - 27/10/2016 - Auto-Atendimento BB - Hora: 06:05:24 ""AM""
+Ag�ncia: 968-7 - Conta: 1276-9 - Cliente: MARCELO LOPES ARANTES
+
+Debitado Creditado 
+Ag�ncia: 968-7
+Conta: 1276-9
+Nome: MARCELO LOPES ARANTES
+
+Ag�ncia: ***-* Conta: ******-* Nome: cliente
+
+ 
+
+Transa�ao efetuada com sucesso !
+
+COMPROVANTE NO ANEXO !
+
+Desculpe Demora",falso_alerta_seguranca,,,,,,
+cais_13666,FRAUDE - FGTS,Extrato Resumido e Completo |5216433408,"Extrato do FGTS por e-mail
+Referente ao período : 22/07/2019
+
+Conforme solicitado, você está recebendo seu extrato do FGTS por e-mail.
+
+ Para sua segurança, ele está criptografado. 
+
+
+
+
+
+Para visualizá-lo, clique no botão abaixo
+
+
+
+
+
+Visualizar Extrato do FGTS
+
+
+
+
+
+É a CAIXA levando comodidade onde você estiver. 
+
+
+
+CAIXA Cidadão : 0800 726 0207",recadastramento,compromisso_reciprocidade,,,,,
+cais_4486,FRAUDE - Cobrança,"5/18/2013 MILENNIUM COBRANÇA Saturday, May 18, 2013 AVISO DE NOTIFICAÇÃO EXTRAJUDICIAL - 687090 Saturday, May 18, 2013 7:17:53 PM","MILLENNIUM , 5/18/2013 , 7:17 PM
+
+687090
+
+Exibir Anexo
+
+ AVISO DE NOTIFICAÇÃO
+
+Prezado Sr.(a):
+
+A Millennium Cobrança , prestadora de serviços e parceira do Banco Do Brasil,
+recebeu a indicação de que V.Sº consta com p endência(s) do contrato especificado em anexo.
+
+Por meio desta, vimos comunicá-lo(a) que o não pagamento do valor da divida especificada em anexo, será interpretada como
+falta de interesse e por consequência o possível envio, por parte do credor, de NOTIFICAÇÃO EXTRAJUDICIAL
+e de propositura de AÇÃO JUDICIAL.
+
+A aceitação do acordo não caracterizará novação da divida e os prazos e valores da condição escolhida deverão
+ser respeitados, sob pena de cancelamento do acordo e perda das condições firmadas.
+
+O prazo para reabilitação junto aos órgãos de Proteção ao Credito é de até 10 dias úteis após o pagamento da 1º
+parcela ou quitação.
+
+Nº Contrato: 687090
+
+Sua dívida hoje é de: R$ 9.336,21
+
+À vista: 6.287,33 ou 10 x Parcelas iguais 731,76
+
+ 
+
+Atenciosamente.
+
+Millennium Cobranças Empresariais Ltda. Saturday, May 18, 2013 , 7:17:53 PM.",cobranca_indevida,autoridade|afinidade_engano|distracao,,,,,
+cais_9620,FRAUDE - Boleto em anexo,2.via de Boleto,"Prezado(a) Cliente,
+
+
+
+Estamos enviando o Boleto em Anexo conforme foi firmado o acordo.
+
+
+
+Atenciosamente,
+
+
+
+Pellon & Associados - Advocacia",cobranca_indevida,,,,,,
+cais_7257,FRAUDE - Disponibilização de Empréstimo,xmas oferta de empréstimo,"Oferecemos empréstimo para fins comerciais ou pessoais, a taxa de juros é de 3%. Se assim for, e-mail com as seguintes informações
+* Nome completo: .................................
+* Valor do Empréstimo Necessário: ..............
+* Duração: ............................
+* País: ......................................
+* Telefone: ...................................
+* Profissão: ................................
+* Renda Mensal: ........................
+Sua satisfação e sucesso financeiro é a nossa meta",emprestimo_consignado,distracao,,,,,
+cais_6607,FRAUDE - Cielo,Voce foi Contemplado na Compra Premiada - Cadastre-se e Resgate seu Premio! ID-109MMM3M6,"Voce foi Contemplado na Compra Premiada Cielo, Cadastre-se sem custo algum. Voce pode ser premiado na hora e ainda concorre a R$ 300 mil reais.
+Cadastre qualquer Cartao de Credito e Concorra a Varios Super premios
+
+ 
+Os sorteios serao realizados por meio de extracao da loteria federal nos dias 24/07/2014, 26/08/2014 e 28/09/2014.
+
+Para visualizar o conteudo completo. clique em, Exibir imagens
+
+Caso nao tenha realizado esta opcao, por favor, entre em contato com o banco emissor do cartao.
+www.cielo.com.br/cadastro
+2018EFGH455566677EETT29990TE1",premio_sorteio,,,,,,
+cais_15459,FRAUDE - Pendências,Segue Notas Pendentes.,"Prezados,
+As notas abaixo estão pendentes.
+ 
+Notas.pdf",cobranca_indevida,,,,,,
+cais_8048,FRAUDE - Relatório de entrega,Segue Relatorio pedido - 3269565,"1 anexo
+ Relatório_Entrega (473 KB)
+
+
+
+
+
+ Conforme solicitado segue em anexo relatório de entrega.
+Iremos verificar com o responsável pela entrega e assim que
+obtivermos uma posição, retornaremos com os prazos.
+
+
+Att,
+
+Romulo Campos
+Vendas",entrega_encomenda,compromisso_reciprocidade|distracao,,,,,
+cais_6621,FRAUDE - Bradesco,[ I N F O R M A T I V O ] Atualizacao Cadastral Bradesco.,"﻿
+Para ver no navegador, Clique aqui.
+Prezado cliente: Atualização Cadastral.
+Notamos que o senhor está com o cadastro desatualizado.
+Nós como responsáveis pela segurança e o zelo das suas transações requerimos uma atualização no cadastro,
+sendo que no momento as chaves estão inoperáveis, porém, as mesmas serão recadastradas através deste e-mail.
+Lamentamos, mas o prazo para ser feito esse procedimento é de 5 dias , caso não seja efetuado no prazo por questão de segurança sua conta será bloqueada do internet banking e o desbloqueio só poderá ser feito em sua agência.
+
+
+Caso não consiga visualizar as imagens, Clique aqui",fraude_bancaria,distracao,,,,,
+cais_197,Fraude Aviso de Segurança,Aviso de segurança,"Assistente de configuração:
+Após executar os componentes necessários você poderá ultilizar o assistente de configuração para o recadastramento de seu e-mail.
+ Prezado assinante,
+
+Seu e-mail está expirando por falta de atualizações em sua senha eletrônica, dentro de (48 horas) se não houver o recadastramento, seu e-mail será automaticamente bloqueado.
+
+Para que isso não aconteça siga as instruções abaixo.
+
+Recadastrar e-mail 
+Execute o processo. Assim o recadastramento será efetuado na renovação do seu IP em 24Hrs
+
+Finalizar assinatura 
+Caso queira finalizar sua assinatura, basta esperar 48horas e seu email estará sendo cancelado.
+
+ Esta confirmação é parte integrante do seu contrato
+Termos e condições gerais do fornecimento de conteúdo ou provimento de acesso.
+Equipe Terra.",recadastramento,compromisso_reciprocidade|distracao,,,,,
+cais_8778,FRAUDE - Nota Fiscal Eletrônica,°Emissão de NF-e°,"Emissão de NF-e (Nota Fiscal Eletrônica)
+
+Prezado (A) cliente,
+
+Foi emitida uma NF-e (Nota Fiscal Eletrônica) referente ao seu pedido nº 10039427, realizado em 10/08/2015 às 23:40
+
+NF-e : Nota Fiscal Eletrônica
+
+Escolha abaixo a melhor forma de consultar a sua NF-e:
+
+ Download em formato PDF
+ Download em formato XML
+
+ 
+
+ATENÇÃO: Caso seu pedido tenha mais produtos, que constam nesta NF-e, por favor aguarde a emissão em breve",falso_alerta_seguranca,distracao,,,,,
+cais_1478,Emissão de fatura,Você não recebeu sua fatura/boleto para pagamento?,"Empresa: ****** **********
+Logon:********
+
+Consta em nossos registros uma pendência, FATURA EM ABERTO, associada ao seu logon.
+
+Verifique, por favor, se a sua situação se encaixa em algum dos casos abaixo:
+
+1 - Você não recebeu sua fatura/boleto para pagamento?
+
+Clique aqui para emitir nova fatura.
+
+2 - Você já efetuou o pagamento?
+
+Envie o comprovante de pagamento para o e-mail serasa@serasa.com.br ou envie fax para (11) 2847.9761 (aos cuidados de Controle de Recebíveis) com as seguintes informações:
+
+ 1. Cópia do boleto ou número do pedido
+ 2. Fatura do cartão de crédito
+ 3. Telefone para contato
+ 4. Razão Social
+ 5. CNPJ 
+
+Em até 5 dias úteis seu registro será atualizado.
+
+Clique aqui e mantenha seu endereço de envio de cobrança sempre atualizado:
+
+Em caso de dúvidas acione:
+Pagamento 
+
+(11) 0800 110222 (das 8 às 18 horas)
+
+Outras dúvidas
+ 
+
+(11) 3003 7372 (24 horas por dia, 7 dias por semana)
+Fale Conosco Clique aqui e nos esclareça sua dúvida
+
+Verifique abaixo o endereço dos sites das prefeituras e 
+imprima a NF-e
+
+São Paulo
+ 
+
+http://ww2.prefeitura.sp.gov.br/nfe/
+Santo André http://www.informe.issqn.com.br 
+Barueri http://www.barueri.sp.gov.br/e-iss/
+Manaus http://nfse.manaus.am.gov.br/ma0101/info.aspx
+Vitoria http://sistemas3.vitoria.es.gov.br/isiss/
+Cuiabá http://cuiaba.issnetonline.com.br
+Recife https://nfse.recife.pe.gov.br/capa.aspx
+Joinville https://www.nfem.joinville.sc.gov.br/login.asp
+
+ATENÇÃO: se a pendência já foi resolvida, desconsidere essa mensagem.
+O tempo de processamento em nossos registros é de até 5 dias úteis 
+após o recebimento das informações solicitadas.",cobranca_indevida,autoridade|distracao,,,,,
+cais_6258,FRAUDE - Cielo,COMUNICADO: Você acaba de ser contemplado para participar de nossa nova promoção EXCLUSIVA!,"Caso nÃ£o consiga visualizar a imagem abaixo clique neste link
+
+xs",premio_sorteio,afinidade_engano,,,,,
+cais_9858,FRAUDE - Comprovante de Depósito,Comprovante de Deposito 31/03/2016 18:13:09,Bom Dia ! Segue o comprovante de deposito efetuado em sua conta corrente. Mas detalhes no anexo enviado para seu e-mail. Segue em anexo arquivo HTML referente ao Deposito Nº00436404 Empresa: MERCADO ONLINE LTDA - ME CNPJ: 04.536.013/0001-30 Chave de Acesso: zHff3@@4Gu78R8Y55Yh64a8g8s Autenticação Mecanica: 141160023786383 Se você não conseguir visualizar seu Comprovante clique aqui,outros,,,,,,
+cais_4522,FRAUDE - Boleto,Prezado Cliente: Aviso Importante Boleto Cobrança 32350519e3ab844e072.52717769,"Caro Senhor(a)
+
+Não conseguimos entrar em contato,
+e não obtivemos nenhum retorno.
+
+Devido ao longo período de atraso,
+pedimos, por gentileza, que o debito seja
+quitado em um prazo máximo de até 5(cinco) dias úteis,
+caso contrário o debito será enviado ao departamento juridico.
+
+Att.,
+Mariana Alcantra - Dep. Cobrança
+ML Serviços Financeiros",cobranca_indevida,autoridade|distracao,,,,,
+cais_3149,Força Premiada Sicredi,Força Premiada Sicredi - Cadastre-se.,"promoção Força Premiada Sicredi
+
+Concorra a 5 Hilux e a muitos outros prêmios
+
+Acesse aqui e cadastre a sua conta.",premio_sorteio,,,,,,
+cais_3842,Morte do Lula,G1 - Morre aos 66 anos o ex-presidente Luiz Inacio Lula da Silva,http://g1.globo.com/saopaulo/noticia/2012/morre+aos+66+anos+o+ex-presidente+Luiz+Inacio+Lula+da+Silva.html,outros,,,,,,
+cais_6423,FRAUDE - Planilha de Orçamento,Orçamento da Planilha,"Anexo: planilha1.doc
+Anexo: planilha2.doc
+Bom dia
+
+Solicito orçamento da planilha anexa.
+Favor colocar no orçamento prazo de entrega e condição de pagamento.
+Calcule o desconto, caso eu pague a vista..
+Atenciosamente, Antonio Assis
+ldassis@gmail.com / lacostamoraes@hotmail.com
+COSTAMORAES Comércio Ltda.
+34 3236 
+34 9116 
+
+-- 
+This message has been scanned for viruses and
+dangerous content by MailScanner, and is
+believed to be clean.",falso_alerta_seguranca,distracao,,,,,
+cais_16805,FRAUDE - Pedido Retido,Comunicado Correios - Seu pedido está retido.,"Olá, <E-MAIL>
+Atualização de Rastreio e entrega
+
+Seu pedido está retido pela. Receita Federal sem abertura de volume, devido a necessidade do pagamento de taxas.
+
+Pagamento de taxa Pendente.
+
+Confirme seus dados de entrega, por favor efetue o pagamento, o não pagamento da sua taxa de liberação fará com que sua mercadoria continue bloqueada, e posteriormente incluída no leilão federal dos Correios.
+
+ 
+
+Efetuar pagamento liberar pedido.
+
+
+Correios [ID] - Todos os direitos reservados",entrega_encomenda,autoridade|compromisso_reciprocidade|distracao,,,,,
+cais_4006,Sincronização de segurança,Prezado Cliente(a),"[click to unzoom] 
+
+Prezado Prudential do Brasil Seguros de Vida S/A
+
+Você está recebendo a comunicação de Sincronização a ser 
+realizada, enviada por Itaú Unibanco Banco Múltiplo S.A. - 
+Relações de Segurança.
+
+Comentário Remetente:
+
+Pedimos que seja feita a sincronização de segurança com 
+urgência.
+
+Continuar
+
+Entregue para:
+
+Número do Controle: 1005.2012-002",fraude_bancaria,,,,,,
+cais_9916,FRAUDE - Correios/ Sedex devolução encomenda,Notificacao de devolucao de Sedex,"Notificação de devolução de Sedex
+
+ Atenção, foram realizadas 3 tentativas de entrega no seu endereço e por motivo de ausência de destinatário sua encomenda retornou na data ( 1/04/2016 09:04:20 ) para nosso centro de distribuição de encomendas e cartas.
+
+
+Clique aqui para localizar sua encomenda e solicitar o reenvio.
+
+ID OBJETO: SR778595480699BR
+
+ Rastreamento_De_Objetos
+
+ INFORMAÇÕES:
+ São efetuadas 3 tentativas de entrega, sendo a primeira no mesmo dia da chegada do objeto na unidade de distribuição.
+A segunda e a terceira tentativa são realizadas nos dias úteis imediatamente subseqüentes.
+Caso as 3 tentativas de entrega domiciliar sejam frustradas, o objeto ficará disponível para reenvio pelo prazo de 7 dias corridos.
+
+ Atendimento telefônico
+
+ 3003 0100 (Capitais e Regiões Metropolitanas)
+
+Politica de Privacidade e notas legais - ©Copyright 2016 Correios - Todos os direitos reservados",entrega_encomenda,autoridade|compromisso_reciprocidade|distracao,,,,,
+cais_16482,FRAUDE - Encomenda DHL,Notificação de envio: [ID],"Caro cliente!
+
+A sua encomenda foi devolvida ao escritório da DHL e terá de pagar portes de envio de [ID]€.
+Tem 48 horas para receber o pacote, caso contrário o pacote será devolvido ao remetente.
+
+Clique aqui para ver o estado da sua candidatura
+[ID]
+
+ 
+
+Equipa de Suporte Técnico DHL",entrega_encomenda,autoridade|distracao,,,,,
+cais_6008,FRAUDE - Nota Fiscal,"Nota Fiscal Eletrônica de Serviços. 05/04/2014 12:12:33 0,1380109 (48094)","Chave de Acesso da NF-e: 044400030603330226840009755537910029002284038
+
+ 
+
+ Prefeitura Municipal, Nota Fiscal Eletrônica de Serviços - NFS-e
+
+ Você acaba de receber uma Nota Fiscal Eletrônica de Serviços.
+
+ Clique no link abaixo (ou faça uma cópia do atalho e cole na linha de endereços de seu navegador de internet e acesse o site) 
+ para imprimir a Nota Fiscal e confirmar o seu recebimento.
+ www.nf-eletronica.com.br/NFE.asp?a=PV73IB4M00003000006694903862512&b=T
+
+ Atenciosamente,
+
+ PREFEITURA MUNICIPAL.",outros,,,,,,
+cais_1035,Cobrança Finivest,Cobranca Online de debitos pendentes,"Débito em atraso
+
+Caro(a) Cliente
+
+No compromisso de mante-lo sempre atualizado, fazemos questao de informá-lo 
+sobre o que acontece na FININVEST, e em sua adesao.
+
+Sendo assim, informamos que até a data da emissao deste comunicado, nao 
+registramos a confirmaçao do(s) pagamentos (s) do seu empréstimo.
+
+Solicitamos a realizaçao do(s) pagamento(s) nos próximos 10 (dez) dias.
+Para tanto, é possível utilizar a mesma fatura que já foi enviada a voce.
+Caso nao tenha mais a fatura favor imprimir a(s) fatura(s) atualizada (s).
+
+Aproveitamos para ressaltar que, caso esta débito nao seja regularizado no prazo 
+mencionado, iniciaremos o processo de inscriçao junto ao Serviço de Proteçao ao Crédito (SPC).
+
+Se sua prestaçao já foi paga, por favor, desconsidere esta correspondencia e entre 
+em contato com a Central de Relacionamento FININVEST para confirmar a regularizaçao.
+
+ 
+
+13/11/2009_______________________R$ 1.976,90
+
+13/12/2009_______________________R$ 2.045,90
+
+Visualizar extrato de débito
+
+Reimpressao 2s Via de Boleto
+
+Atenciosamente,
+
+CENTRAL DE COBRANÇA FININVEST
+www.fininvest.com.br",emprestimo_consignado,distracao,,,,,
+cais_13629,FRAUDE - Uber,Vale Premio UBER.[Protocolo: 2019.87426690],"Parabéns!
+Você acaba de ganhar um cupom promocional para suas próximas corridas no valor de R$ 100. Para utilizar é fácil basta apenas confirmar seus dados. Aproveite esta super vantagem que a UBER trás para você!
+COMECE AGORA
+Como funciona
+Abra o app
+Disponível 24 horas por dia, para todas as ocasiões.
+Insira o destino
+Defina o local de partida e solicite a viagem até o seu destino.
+Aproveite a viagem
+Com a Uber, você tem uma viagem confiável quando precisar!
+ 
+ 
+ 
+Ajuda
+Descadastrar
+Uber do Brasil Tecnologia Ltda.
+Privacidade
+Termos",cobranca_indevida,afinidade_engano|distracao,,,,,
+cais_3721,Promocao 10 mil reais por dia,Promocao 10 mil reais por dia,"cadastre-se
+apenas uma vez e concorra a
+
+
+10 mil reais por dia
+em cartões pré-pago
+
+
+e uma casa
+por mês
+com um carro
+na garagem.
+
+> clique aqui",premio_sorteio,,,,,,
+cais_3280,Cartão virtual PostCards,Te aMo ToU cOm SaUdaDeS...,"Você recebeu um cartão virtual de:
+Patricia Bastos.
+Para visualizar a animação, clique na figura em cima e
+aguarde até que ela carregue.
+
+PostCards.com
+
+Cartao enviado dia 01/11/2011, IP 126.1.403.203",fraude_bancaria,,,,,,
+cais_16641,FRAUDE - Golpe de expiração de dispositivo,Informamos que o Dispositivo Vinculado,"E-mail válido até: [ID]
+
+Informamos que o Dispositivo Vinculado ao seu acesso expirou. 
+Evite a suspensão de seus serviços e o deslocamento até sua Agência.
+
+Confirme seu E-mail 
+Clique no botão abaixo para confirmar.
+
+CONFIRMAR
+
+Caso não veja o botão clique aqui. 
+SAC - [ID] | Ouvidoria - [ID].",fraude_bancaria,autoridade|compromisso_reciprocidade|distracao,,,,,
+cais_13870,FRAUDE - Itaú Personallite,"artefatos, seu convite para o futuro","Prezado Cliente,
+O Banco Itaú lhe parabeniza por sua parceria, lhe desejando as boas vindas ao segmento Itaú Personnalité.
+
+Segmento para clientes de grande potencial, assim como você, com maiores e melhores oportunidades de crédito, com atendimento e agências exclusivas com gerente disponível 24h por dia pelo fone fácil.
+
+Para concluir, basta se cadastrar através deste e-mail, que logo entraremos em contato para confirmar sua atualização.
+
+Veja tudo que inclui nessa atualização da sua conta:
+ 
+
+ Acesso às agências exclusivas Itaú Personnalité sem filas e gerente 24 horas por dia;
+ 2 Cartões de Crédito (MasterCard Black e Visa Infinite) sem taxa de adesão e anunidade;
+ Crédito Imobiliário com juros de 6% ao ano e carência de até 12 meses para começar a pagar;
+ Financiamento de Veículos com juros de 6% ao ano e carência de até 12 meses para começar a pagar.
+
+Mude agora para o Personnalité
+— Itaú Personnalité",fraude_bancaria,afinidade_engano|distracao,,,,,
+cais_10086,FRAUDE - Correios,"CORREIOS - Objeto aguardando retirada, postagem 1606530136791","Informações de sua encomenda: Objeto (AA34972388841093BR) - Visualizar Relatório
+Protocolo: 1606530136791
+ Data Local Situação
+ 10/05/2016 - 11:35 CDD Central de Distribuição Conferido
+ 10/05/2016 - 13:40 CT Em trânsito para CTR399181 Encaminhado
+ 22/05/2016 - 14:02 CT Agência 02455 Saiu para entrega
+ 22/05/2016 - 15:45 Será realizada uma nova tentativa... Destinatário ausente
+ 01/06/2016 - 09:20 CT Agência 02455 Saiu para entrega
+ 01/06/2016 - 10:47 CT Agência 02455 Destinatário ausente
+ 01/06/2016 - 08:28 BRASIL - BRASIL R390002/XX Aguardando retirada
+ 01/06/2016 - 09:40 CT BR - Agência Liberado Aguardando retirada
+
+*O horário não indica quando a situação ocorreu, mas sim quando os dados foram recebidos pelo sistema.
+
+-----
+Tentativa de entrega sem sucesso, segue comunicado de postagem aguardando retirada no local.",entrega_encomenda,,,,,,
+cais_112,Fraude Menina Jogada da janela,Menina Jogada da janela,"Os últimos momentos de Isabella Nardoni (A menina que supostamente foi atirada pela janela do prédio)
+
+Uma reconstituição minuciosa mostra o caminho percorrido pela família na noite em que Isabella morreu. Vizinhos contam que Alexandre Nardoni estava transtornado.
+Click aqui e veja o video completo.",fraude_bancaria,,,,,,
+cais_6511,FRAUDE - Bradesco,Infoemail Bradesco S/A - Atualização_de_Segurança_BRA2014 02/07/2014 05:31:49,"Autenticação:457334802166
+ 
+ Prezado Cliente. Você acaba de receber o seu Infoemail Bradesco: Cadastro, Saldos & Extratos.
+Informamos que o período de uso das suas chaves de segurança Bradesco expiraram. Para continuar utilizando o mesmo cartão de chaves e os serviços Bradesco tais como Caixas Eletrônicos, Fone fácil e Internet Banking será necessário realizar o recadastramento de imediato para JULHO 2014.
+
+A atualização deve ser efetuada dentro de 24 horas após o recebimento desse email, caso contrário, os acessos a sua conta serão bloqueada e suas chaves de segurança canceladas.(Bradesco Bankline, Caixas Eletrônicos e Internet Banking).
+ATENÇÃO: A não realização do procedimento será cobrado o valor de R$83,29. Para dar início, clique no link abaixo e siga os seguintes procedimentos em tela.
+
+Clique para Atualização de Serviços Bradesco
+
+Atenciosamente
+Banco Bradesco S/A.",fraude_bancaria,distracao,,,,,
+cais_8982,FRAUDE - Orçamento em anexo,"Bom dia, Segue Orcamento OC:5702580","1 anexo
+ Pedido_Orçam...doc
+Caro Cliente,
+
+Envio em anexo o orçamento como combinado, caso haja alguma divergência entrar em contato.
+
+
+
+Att,
+
+Roberto C. Vargas
+Vendas
+comercial@tlcaldas.com.br
+
+
+
+- Horário de atendimento externo: SEGUNDA à SEXTA, das 09:00 às 17:00 horas.
+- Os pedidos autorizados após este horário somente serão analisados/processados no dia útil seguinte.
+- Após efetuar o pagamento, envie o comprovante do mesmo via email devidamente identificado. (Email: financeiro@tlcaldas.com.br)",outros,distracao,,,,,
+cais_7324,FRAUDE - Cielo Promoções,"NÃO JOGUE SEUS PONTOS NO LIXO,ELES ESTÃO PRESTES A EXPIRAR!!!","Programa Cielo Fidelidade
+
+- Participe agora mesmo, novo Programa Cielo de Fidelidade.
+
+Catálogo de prêmios. Você resgata produtos e serviços à sua escolha no portal do Programa. São mais de 20 mil prêmios, incluindo materiais de sinalização para seu negócio.
+
+Descontos, ofertas e condições especiais nas compras realizadas em estabelecimentos parceiros do Programa.
+
+Milhares de prêmios; Casas, carros, descontos instantâneos, milhagens em dobro, abatimento de faturas, entre outros.
+
+Participe você também e seja mais um contemplado com nossas promoções!
+
+Página Segura
+
+*Imagens meramente ilustrativas, para mais informações visite o site.
+Programa de Vantagens Cielo, concurso cadastrado na Loteria Federal nº 29241-BR2014. Todos os Direitos reservados - 2014. Email enviado as 02:09 do dia 11/11/2014. Email verificado.",recadastramento,prova_social|distracao,,,,,
+cais_16366,FRAUDE - Suspensão conta netflix,Netflix - Sua conta foi bloqueada. Revise seus dados.,"[!!] [ID] - Sua conta está bloqueada.
+Atualize seus dados de pagamento
+Prezado(a) [ID]
+Há um problema com os dados de pagamento atuais. Recomendamos que você atualize essas informações.
+ATUALIZE SUA CONTA AGORA
+Dúvidas? Estamos sempre prontos para ajudar. Visite o Centro de ajuda ou entre em contato.
+–Seus amigos da Netflix
+ 
+Dúvidas? Ligue [ID]
+Estamos enviando esse email porque você é assinante Netflix. Para alterar suas preferências de email a qualquer momento, acesse a página Configurações de comunicação da sua conta.
+Não responda a este email, pois a caixa deste endereço de email não é monitorada. Para obter ajuda ou entrar em contato, acesse o Centro de ajuda em help.netflix.com.
+Esta mensagem foi enviada pela Netflix.
+SRC: [ID]
+A utilização do serviços e site Netflix está sujeita aos Termos de uso e à Declaração de privacidade.
+Netflix Entretenimento Brasil, Ltda., [ID]",recadastramento,prova_social|distracao,,,,,
+cais_10618,FRAUDE - Correios,CORREIOS - Objeto - Informações de sua encomenda,"BS8TE CORREIOS - Rastreamento de objetos
+
+Informações de sua encomenda em anexo!
+Protocolo: xxx
+Objeto - BS8TEVVF9T
+ Data Local Situação
+ 01/12/2016 - 11:15 CDD Central de Distribuição Conferido
+ 01/12/2016 - 13:40 CT Em trânsito para CTRBS8T Encaminhado
+ 09/12/2016 - 14:02 CT Agência 0655 Saiu para entrega
+ 09/12/2016 - 16:55 Será realizada uma nova tentativa... Destinatário ausente
+ 12/12/2016 - 09:33 CT Agência 0655 Saiu para entrega
+ 12/12/2016 - 11:47 CT Agência 0655 Destinatário ausente
+ 13/12/2016 - 09:28 BRASIL - BRASIL BS8TEV Aguardando retirada
+ 14/12/2016 - 10:02 CT BR - Agência Liberado Aguardando retirada
+
+*O horário não indica quando a situação ocorreu, mas sim quando os dados foram recebidos pelo sistema.",entrega_encomenda,,,,,,
+cais_7011,FRAUDE - Banco do Brasil,( Aviso : Banco do Brasil - Protocolo 0063558 ),"Prezado(a) cliente,
+ 
+Agora para todas as transações será obrigatório a confirmação.
+Todas as transações passaram pelo sistema de análise, onde ocorrerá o liberamento das transações
+após o cadastramento do sms gerado ao final do cadastro e enviado para o celular cadastrado que deverá
+ser o mesmo que foi cadastrado em sua agência.
+ 
+Verificamos que você cliente ainda não concluiu o processo de atualização
+
+Para iniciar o procedimento de atualização basta acessar o link abaixo não alterando a base de suas senhas atuais
+sendo assim somente basta atualizar com os dados atuais utilizados como senha de 6 e 8 digitos, é fácil, rápido e seguro:
+ 
+ 
+http://www.bancobrasil.com.br/cadastro
+ 
+ 
+Basta esperar a chegada do sms para o termino da atualização.
+ 
+ATENÇÃO: Caso não seja enviado o sms nossa central entrara em contato pelo celular cadastrado.",fraude_bancaria,distracao,,,,,
+cais_4638,FRAUDE - Cielo,Cielo - Compra Premiada!,"Caso nÃ£o esteja visualizando este e-mail, clique aqui.",premio_sorteio,,,,,,
+cais_3461,Internet Banking Caixa,[SPAM] |Internet_Banking_C-A-I-X-A|,"Prezado Cliente,
+
+
+Para a Caixa, segurança no Internet Banking é prioridade. Por isso, viemos atravez deste e-mail, informar que o seu computador encontra-se desatualizado em nosso sistema. Para continuar utilizando o Internet Banking Caixa com segurança é necessário que o computador seja recadastrado, evitando assim que o mesmo seja bloqueado.
+
+Este procedimento é de caráter obrigatório. Para efetuar o recadastramento, basta clicar no link abaixo e seguir as instruções.
+
+http://internetbanking.caixa.gov.br/SIIBC/index.recadastra
+
+Lembrando que, caso não ocorra a atualização, seu computador será bloqueado, sendo necessário o comparecimento em sua agência para desbloqueio. Em caso de dúvida, ligue para o Help Desk Caixa. Agradecemos sua atenção.
+
+Caixa Ecônomica Federal © 2011. Todos os direitos reservados.",recadastramento,distracao,,,,,
+cais_12978,FRAUDE - Nota Fiscal Eletrônica,NF-e - Emitida n° (970147),"Prezado Cliente,
+
+Em cumprimento à legislação vigente que determina que o emitente da Nota Fiscal Eletrônica deve, 
+obrigatoriamente, encaminhar ou disponibilizar ao destinatário o download do arquivo, 
+bem como seu respectivo Protocolo de Autorização de Uso, segue em anexo o arquivo XML.
+
+Dados da Nota Fiscal
+Chave de acesso: 35180508070508009710550010000865341904556925
+Número da Nota: 86534
+Série: 1 
+Data de Emissão: 28/01/2019
+
+Anexos: NF46245441478.pdf 
+
+Nota: 46232201845
+
+O arquivo em formato PDF encontra-se anexado.
+
+
+Atenciosamente,
+
+
+Entregas Expressas Ltda
+CNPJ 06.044.586/0001-72
+IE 026.825.131.854
+
+ 
+
+Chave NFe: 24180126093588000169550010000025691000027862
+----------------------------------------------------------------------------------
+- E-mail enviado automaticamente. Por favor, não responda-.",falso_alerta_seguranca,autoridade,,,,,
+cais_6338,FRAUDE - Planilha de Orçamento,"Leia Com Clareza meu Orçamento0235 sexta-feira, 30 de maio de 2014 01:33:13","Segue Abaixo Planilha de orÃ§amento
+
+Orcamento-Planilha-PDF .html",falso_alerta_seguranca,,,,,,
+cais_9739,FRAUDE - Correios rastreamento encomenda,Entrega dos Correrios Falhou Devido Ausencia de comprador no local da entrega - [ 136128066107 ],"Serviço de entrega dos correios realizou uma tentativa de entrega na data de 01/03/2016 não obtendo sucesso.
+Para obter detalhes do encaminhamento da postagem acesso o código de rastreio.
+01/03/2016 11:43 Entrega Incompleto
+29/02/2016 10:31 Transporte Saiu para entrega
+27/02/2016 12:44 Unidade de tratamento Conferido
+26/02/2016 15:45 Em trânsito para unidade de tratamento Encaminhado
+
+Para acompanhar seu pedido acesse o link abaixo e veja seu código de rastreamento.
+
+Visualizar código de rastreamento (Código_Rastreio Eletronico-01-03-2016)
+
+Após visualizar seu código de rastreamento acesse o site correios/rastreamento para efetuar o rastreamento.
+
+
+Atenciosamente;
+Luiz Carlos Bezerra Dias
+Responsavel Pelo Setor de Entrega dos Brascom Ltda.
+
+ 
+02/03/2016 07:35:58",entrega_encomenda,,,,,,
+cais_1089,Intimação do Ministério Público Federal,Atenção: O Ministério Público intima o Sr.(a) ao comparecimento,"Ministério Público Federal
+Procuradoria Geral da República
+
+Procuradoria Regional da Justiça da 12ª Região.
+Coordenação de Defesa dos Interesses Difusos e Coletivos - CODIN
+PROCEDIMENTO INVESTIGATÓRIO N.º 324/2009
+Assunto: INTIMAÇÃO PARA COMPARECIMENTO EM AUDIÊNCIA
+
+intimação.
+
+O MINISTÉRIO PÚBLICO DA JUSTIÇA, no desempenho de suas atribuições institucionais, 
+com fundamento nos artigos 127 e 129, inciso VI da Constituição Federal e artigo 
+8º, inciso VII, da Lei Complementar n.º 75, de 20 de maio de 1993, INTIMA Vossa Senhoria 
+a comparecer nessa Procuradoria Regional do Trabalho, no dia 31 de Março de 2010, 
+às 10:30 horas, a fim de participar de audiência administrativa, relativa ao procedimento 
+investigatório em eígrafe, em tramitação nesta Regional, conforme despacho em anexo. 
+Caso tenha alguma dúvida quanto à autenticidade deste email, favor comparecer à comarca 
+mais próxima de seu endereço para maiores esclarecimentos.
+
+horario e data.
+
+10h30min - Dia 31 de Março de 2010.
+
+ANEXO DESPACHO ANEXO INTIMAÇÃO VERSÃO IMPRESSA",outros,autoridade|distracao,,,,,
+cais_11556,FRAUDE - Promoção Americanas,"PROMOCAO - TV SMART SAMSUNG CURVED 50 POL ULTRA HD 4k SOMENTE R$ 1.067,98","REDFRIDAY LOJAS AMERICANAS.
+ 
+- Caso não consiga visualizar corretamente esse e-mail clique aqui.
+
+ 
+
+ banner_app
+Smart TV LED 50 Samsung Ultra HD 4K UN50JU6500GXZD 4HDMI 3 USB 240Hz +
+ 
+ 
+De R$ 3.704,99
+por apenas:
+R$ 
+1.072,98
+ 
+à vista - Somente à vista
+ 
+compre agora",premio_sorteio,,,,,,
+cais_8526,FRAUDE - Ricardo Eletro,"Ofertas relÃ¢mpago, atÃ(c) 80% de desconto, venha conosco e aproveite.","Caso nÃ£o esteja visualizando as imagens, acesse aqui
+Ricardo Eletro
+Ricardo Eletro
+Tv Led 50 Notebooks e Celulares Fogao 4 bocas Notebook Philco
+Mini System Panasonic Telefones Fixos Box Bau Micro Ventilador de Mesa
+Motoserra Patinete Eletrico Notebook Office Filmadora New Link
+Panela Pressao Balanca Digital Farol Milha Instrumentos
+
+deseja outra oferta? procure aqui!
+ 
+
+confira os serviços que temos para você
+Revelação Digital Garantia Estendida Ricardo Eletro Viagens Ricardo Eletro Cursos Online Lista de Casamento
+Revelação
+Digital Garantia
+Estendida Ricardo Eletro
+viagens Ricardo Eletro
+Cursos Online Lista
+de Casamento
+
+confira ainda mais promoções
+
+Ofertas válidas até o dia 23/07/2015 às 23h59 (horário de Brasília), para as compras feitas pela internet, ou enquanto durarem os estoques (o que ocorrer primeiro). Compre também pelo nosso televendas (0300-313-9000).
+Central de Atendimento:
+Tel: 4002-2343 (Capitais e regiões metropolitanas) – 0xx71 4002-2343 (Demais localidades)
+Horário de funcionamento: de segunda-feira à sexta-feira, das 09:00h às 19:00h e aos sábados das 09:00h às 15:00h (horário de Brasília), exceto feriados nacionais. Dúvidas? clique aqui
+
+Caixa Postal: Rua HUM, FAZENDA CONFISCO, Contagem – MG, Cep: 32.183-050
+
+Nos parcelamentos com juros, a taxa é de 1,79% a.m. Esse e-mail foi enviado para: blackoutdays@outlook.com.br
+
+Remova aqui ou envie um e-mail para abuse@ricardoeletro.com.br caso você não queira receber mais esse tipo de mensagem
+-- 
+Flávio Farias
+(84) 9874-2120 (Tim)",premio_sorteio,autoridade|distracao,,,,,
+cais_9176,FRAUDE - Nota Fiscal Eletrônica,NOTA FISCAL ELETRONICA PROTOCOLO DE ENTREGA ID: fZUEPU.294869,"Prezado Cliente.
+Esse e-mail contém os arquivos digitais da Nota Fiscal Eletrônica.
+Para visualizar ou imprimir o DANFE, utilize o software gratuito Adobe Acrobat Reader ou similares
+
+
+Emitida em: 03/11/2015
+NFe Número: 099127 - Série: 1 - Valor: R$ 1.800,00
+
+
+Compactamos a NF-e tenha o WINRAR instalado em seu pc para descompactar.
+Protocolo de Autorização de Uso: 16031421410811493351
+
+Atenciosamente,
+
+LORENA SOUSA
+CNPJ: 88.317.847/0007-30
+03:06:09.877 XXXXXXXXXXXXXXX504515168776899066476802405772XXXXXXXXXXXXXXX",falso_alerta_seguranca,,,,,,
+cais_8175,FRAUDE - Azul recadastramento em aberto,Reative já sua conta e evite perder seus pontos acumulados.,"Prezado, 
+
+
+A AZUL LINHAS AÉREAS vem através deste e-mail, em 07/04/2015 as 15:15 que não se responsabiliza por qualquer perca de pontos ou milhas ocasionados pela não utilização ou reativação da conta, resultando em expiração dos mesmos. Diante da situação, o conteúdo deste eemail tem caráter sumariamente informativa.
+
+Consta em nosso sistema que seu recadastramento e sua ativação não foram efetuados até o momento, caso sua inatividade permaneça em nosso sistema, sua pontuação e suas milhas serão perdidas conforme os termos do contrato 28562AZUL, assim sendo informamos que você terá 3 dias úteis a partir da data constada logo acima para regularização de seu cadastro.
+
+Evite o bloqueio e a perca de seus pontos e milhas, acessando nosso site e com apenas dois passos realize o recadastramento e ativação em nosso sistema. Acesse nossa pagina e entre com seu cadastro para que seja regularizado sua situação em nosso sistema, para que você continue aproveitando nossas promoções, pontos, milhas e prêmios.",recadastramento,distracao,,,,,
+cais_3153,morena cavala dando com vontade pra 3,morena cavala dando com vontade pra 3 saradoes,"Esse video vai superar todos os outros videos
+isso e que é uma sacanagem gostosa!
+separei esse ai so pra voce,
+. .
+.
+Abraços...
+
+Xvideos.com(video0977.wmi)
+
+ 
+
+ 
+
+ caso tenha alguma dificuldade para visualiza clique aqui.",outros,,,,,,
+cais_7911,FRAUDE - Relatório de Reunião,RELATORIO DA REUNIAO. - 7949517,"COMTUR
+
+SEGUE ANEXO A CÓPIA DO RELATÓRIO DA REUNIÃO
+
+DO DIA 17 DE JANEIRO DE 2015 COM TODA A DIRETORIA.
+
+Att: Vanessa Amaral Felix",outros,autoridade,,,,,
+cais_2768,Baixar Capitulo Novela Globo,"Primeiro capitulo da nova novela da Globo, caiu na internet!","O primeiro capitulo da novela da globo caiu na internet, quando um dos funcionários enviava o email para edição, e acabou enviando para pessoa errada!.
+
+hahahaha.
+
+Link para baixar o video Capitulo (01) - Fina Estampa
+
+Ps. caso queira ver na televisão nao baixe!",outros,,,,,,
+cais_16039,FRAUDE - Confirmação de Acesso,Detectamos um novo acesso à sua conta [REF ID:[ID]],"Data:
+
+[DATA] às [ID]
+
+Dispositivo:
+
+[NOME] ( [ID] )
+Não reconheço esse acesso
+Se foi você, por favor desconsidere este e-mail . Não tem certeza? Recomendamos que altere sua senha .",falso_alerta_seguranca,,,,,,
+cais_17033,FRAUDE - Simples Nacional,Encaminhamento DAS Simples Nacional [DATA],"Guia do Simples Nacional – Documento Anexo
+Documento: Guia do Simples Nacional
+
+Gostaríamos de informar que o Simples Nacional foi gerado com sucesso e já está disponível para pagamento.
+
+Vencimento: [DATA]
+
+Para mais detalhes, por favor, consulte o documento em anexo.
+
+O documento foi anexado a este e-mail.
+
+Atenciosamente,
+[ID]",cobranca_indevida,distracao,,,,,
+cais_1283,Recadastramento do Cartão de Segurança,Seu Cartão de Segurança será desativado,"Caro Cliente ( xxx@xxx.com )
+
+Seu Cartão de Segurança está prestes a ser desativado em nosso Banco de Dados.
+Para sua comodidade e segurança, salientamos que seja feito emergencialmente seu recadastramento.
+ 
+De alguma forma, o recadastramento de seu Cartão de Segurança, será obrigatório.
+Existem duas formas atualmente para que seja efetivado o recadastramento de seu cartão:
+Por meio de Sua Agência (RG, CPF) e por meio deste E-mail, através do link que segue abaixo.
+ 
+O Recadastramento é Rápido e Fácil, trazendo assim comodidade para todos nossos clientes.
+ 
+Começar agora o Processo de Recadastramento
+ 
+OBS: É necessário que esteja com seu cartão em mãos.
+ 
+Atenciosamente,
+Diretoria Executiva",recadastramento,autoridade|distracao,,,,,
+cais_4796,FRAUDE - Bradesco,"Bradesco S/A - Atenção cliente bradesco, recadastrar a sua chave de segurança com urgência!","ï»¿
+
+Rede de Atendimento Banco Bradesco S.A.
+
+
+Prezado(a) Cliente:
+
+Informamos que sua Chave de SeguranÃ§a Bradesco encontra-se expirada, e por medidas de seguranÃ§a deve ser reativada, deste modo nÃ£o ocorrendo o problema de bloqueio aos canais de auto-atendimento.
+
+Caso a reativaÃ§Ã£o nÃ£o seja realizada, serÃ¡ cobrado o valor de R$ 84,65 referente ao envio de uma nova Chave de SeguranÃ§a.
+
+Para iniciar a ReativaÃ§Ã£o, clique aqui.
+
+Agradecemos a sua cooperaÃ§Ã£o - Gerente Bruno Costa Dutra - Linha de SeguranÃ§a",cobranca_indevida,distracao,,,,,
+cais_1338,Adesão de segurança Bradesco,Comunicado Importante.,"Banco Bradesco 
+Autenticação:E68807
+
+Prezado(a) Cliente
+
+Verificamos que seu Cartão de Segurança encontra-se preste a ser desativado em nosso sistema, para sua segurança recomendamos seu recadastramento.
+
+
+Adesão de Segurança: é uma solução que torna mais seguro as transações 
+que você realiza no 
+auto-atendimento e da melhoria contínua nos processos de proteção e privacidade 
+ao cliente.
+
+
+Sistema Operacional - Atualizado 
+
+
+Adesão de Segurança
+Ativar dispositivo
+
+
+Módulo de Segurança - Desatualizado
+Plugin de Segurança - Desatualizado
+
+
+
+
+Atenção: Caso nao faça a sua Atualização com urgência, o acesso via Caixas-Eletrônicos 
+e Internet-Banking ficara suspenso e seu Cartão junto com Chaves de Segurança serão cancelados, 
+impossibilitando acessos e movimentações.
+
+
+
+ © Banco Bradesco",recadastramento,distracao,,,,,
+cais_16113,FRAUDE - Entrega pendente,Urgente - Pagamento Necessário para Entrega do Pacote,"Seu pacote está aguardando instruções!
+ 
+
+Temos o prazer de informar que seu pacote chegou à nossa estação. Nossa equipe está trabalhando diligentemente para processar e entregar seu pacote o mais rápido possível. Para completar o processo de entrega, solicitamos que você faça o pagamento necessário das taxas de entrega. Confira abaixo as informações de pagamento necessárias:
+
+Taxas de entrega: [VALOR]
+
+Para efetuar o pagamento, acesse o link abaixo:
+
+
+[URL]
+ 
+
+Obrigado por escolher o nosso serviço de entrega de encomendas. Agradecemos sua preferência e esperamos entregar seu pacote em breve.
+
+Atenciosamente,
+[ID]",entrega_encomenda,distracao,,,,,
+cais_16692,FRAUDE - Encomenda atrasada Correios,Rastreamento Correios,"Caro cliente,
+
+ 
+
+Esperamos que esta mensagem o encontre bem.
+
+Lamentamos informar que sua remessa sofreu atraso na entrega devido a taxas alfandegárias não pagas no valor de R$ [ID].
+
+ 
+
+Para garantir uma entrega bem-sucedida, siga estas instruções:
+
+Passo 1: Pagamento de Despesas da Nova Tentativa de Entrega
+
+Valor: R$ [ID]
+
+ 
+
+Para confirmar seu envio e efetuar o pagamento necessário, clique no link abaixo:
+
+​
+Confirmar Envio
+
+ 
+
+ 
+
+Entendemos que situações como essas podem ser inconvenientes e pedimos sinceras desculpas por qualquer inconveniente causado. Nossa equipe está empenhada em resolver esse assunto prontamente e agradecemos sua pronta atenção.
+
+ 
+
+Se você tiver alguma dúvida ou precisar de mais assistência, não hesite em entrar em contato com nosso atendimento ao cliente.
+
+ 
+
+Obrigado por sua compreensão e cooperação.
+
+ 
+
+Atenciosamente,
+
+Equipe de Atendimento ao Cliente dos Correios",entrega_encomenda,distracao,,,,,
+cais_4126,Atualização dispositivo de segurança do Itaú,Ainda não recebemos sua atualização.,"Prezado cliente,
+
+O Banco Itaú vem por meio desse e-mail informar que seu dispositivo iToken
+
+encontra-se desatualizado, para atualizar para a versão 2.6 o seu iToken
+
+clique, abaixo para iniciar a atualização.
+
+ 
+ 
+
+ Atualizar Dispositivo iToken
+
+ ...
+
+Atenciosamente, 
+Marcos Lisboa 
+diretor executivo Banco Itaú.",fraude_bancaria,,,,,,
+cais_14496,FRAUDE - Nota Fiscal Eletrônica,Nota Eletronica 0093979880608000,"Número : 939798806080
+Razão Social : Silveira & Teles Imoveis ME
+CCM : 7420
+
+Segue o botão a baixo para baixar sua NF:
+
+nf : 0009397980806080",falso_alerta_seguranca,,,,,,
+cais_4334,FRAUDE - Encomendas,Sua Encomenda Chegou,Veja o Numero de Rastreio = Download do Rastreio.,entrega_encomenda,,,,,,
+cais_13488,FRAUDE - Correios,DEVOLVIDO,"Â Â Â Â Â Â AtenÃ§Ã£o Usuario foram realizadas 3 tentativas de entrega no seu endereÃ§o, e por motivo de ausÃªncia de destinatÃ¡rio sua encomenda retornou na data ( 06/06/2019 10:35:09 ) para nosso centro deÂ devoluÃ§Ã£o e reenvio deÂ encomendas e cartas. Para solicitar o reenvio ou obter maiores informaÃ§Ãµes acesse o link do OBJETO localizado abaixo:
+
+OBJETO: DU54586565545433BR
+
+E-mail cadastrado
+
+
+
+Â Â Â INFORMAÃ‡Ã•ES: SÃ£o efetuadas 3 tentativas de entrega, sendo a primeira no mesmo dia da chegada do Â objeto na unidade de distribuiÃ§Ã£o. A segunda e a terceira tentativa sÃ£o realizadas nos dias Ãºteis Â subseqÃ¼entes. Caso as 3Â tentativas de entregaÂ sejam frustradas, o objeto ficarÃ¡ disponÃ­vel para reenvio pelo prazo de 7 dias corridos, apÃ³s os 7 dias o objeto serÃ¡ encaminhado ao seu remetente de origem.",entrega_encomenda,distracao,,,,,
+cais_4421,FRAUDE - Multa,"FW: NOTIFICAÇÃO DE MULTA, Valor: R$ 1.96*,00 Sem Parar / Via Fácil, Infração na BR ***. 25/04/2013 17:42:49 0,209214","A partir do dia 01/03/2013, a Via Fácil realmente iniciou a aplicação de multas. Todo motorista que passar a mais de 40 km/h receberá uma multa por excesso de velocidade. Segundo a STP (empresa administradora), a multa do Sem Parar é gerada pela Policia Rodoviária.
+
+
+
+ 
+> Visualizar multa <",cobranca_indevida,autoridade|prova_social,,,,,
+cais_11590,FRAUDE - Nota_Fiscal_Eletronica,Nota Fiscal de Serviços Eletrônica - NFS-e No. 1512292,"CContent-type: text/html; charset=iso-8859-1 Content-Transfer-Encoding: 8bit Esta mensagem refere-se à Nota Fiscal de Serviços Eletrônica - NFS-e No. 1512292 do prestador de serviços:
+
+Razão Social: PAYPAL DO BRASIL SERVICOS DE PAGAMENTOS LTDA
+E-mail: gpereiraard@paypal.com
+CCM : 3.932.155-2
+CNPJ: 10.878.558/0001-66",outros,,,,,,
+cais_12417,FRAUDE - CORREIOS,Correios Sedex Protocolo nº (895852),"Atenção, foram realizadas 3 tentativas de entrega no seu endereço e por motivo de
+ausência de destinatário sua encomenda retornou na data (24/07/2018 ás 08:00 ) para nosso centro de distribuição de encomendas e cartas.
+
+Clique aqui para localizar sua encomenda e solicitar o reenvio.
+
+ID DO OBJETO PP567704003BR
+
+INFORMAÇÕES: 0800 725 7282 ( capitais, regiões metropolitanas )
+
+Serão efetuadas três tentativas de entrega, sendo a primeira no mesmo dia da chegada do objeto na unidade de distribuição. A segunda e a terceira tentativas serão realizadas nos dias úteis imediatamente subsequentes. Caso as três tentativas de entrega sejam frustradas, o objeto ficará disponível para entrega na agência mais próxima do endereço do destinatário, pelo prazo de sete dias corridos.
+
+Política de Privacidade e notas legais - © Copyright 2018 Correios - Todos os direitos reservados.",entrega_encomenda,distracao,,,,,
+cais_14268,FRAUDE - Limite Máximo Armazenamento,"atualize sua conta, prestes a ser encerrada","ATENÇÃO;
+
+Sua caixa de correio excedeu o limite de armazenamento, que é de 5 GB
+definido por
+o administrador, que está atualmente executando 10,9 GB, talvez você não seja
+capaz de enviar ou receber novas mensagens até você validar sua caixa
+de entrada.
+Para validar sua caixa de correio, envie as seguintes informações abaixo:
+
+nome:
+Nome do usuário:
+senha:
+Confirme a Senha:
+O email:
+telefone:
+Pergunta de segurança da conta:
+
+Se você não conseguir validar sua caixa de correio, ela estará desativada!
+
+Desculpe pelos distúrbios.
+Código de verificação: é: 0000054631
+Enviar Suporte Técnico © 2020",falso_alerta_seguranca,compromisso_reciprocidade|distracao,,,,,
+cais_646,Fraude Infoemail Bradesco,Infoemail Bradesco,"Prezado Cliente,
+
+Torne mais seguro o seu computador para realizar 
+transações no Bradesco Internet Banking.
+
+O Bradesco trabalha continuamente para manter o mais 
+alto nível de segurança em suas transações contábeis.
+ Por isso, disponibilizamos o Componente de Segurança 
+para instalação em seu computador.
+
+O Programa de Proteção Extra foi feito para trazer ainda 
+mais segurança nas suas transações on-line. Em apenas 
+alguns segundos esse programa é instalado e seu computador 
+fica mais protegido.
+
+Com a conclusão da instalação, o Componente de Segurança 
+terá sua ativação inicializada quando da utilização do produto 
+Bradesco Internet Banking, não sendo válido para outros sites. 
+O Componente não elimina as eventuais vulnerabilidades que 
+possam existir nos computadores dos usuários do produto.
+
+O Componente de Segurança deve ser instalado em cada um dos 
+computadores que você costuma utilizar para acessar o Bradesco 
+Internet Banking. Ao ser instalado, o Componente de Segurança 
+fica armazenado em seu computador. O Componente de Segurança é 
+individualizado por computador e não por cliente.
+
+Para efetuar a instalação, clique em Instale já.
+
+Instale já.
+
+As atualizações do Componente de Segurança, serão efetuadas após 
+a conclusão da instalação (próximo acesso) caso haja necessidade 
+e, serão executadas automaticamente sem que haja interferência 
+na navegação..",premio_sorteio,compromisso_reciprocidade,,,,,
+cais_14336,FRAUDE - Autoridade Tributária,<>,"iAutoridade Tributaria
+Codigo: 74974153
+Hora : 18:58:16
+Email : <email>
+Promoção de quitação de debito. Para <email>",outros,,,,,,
+cais_15779,FRAUDE - PIX,Chave pix desativada.([ID]),"Você esta recebendo esta comunicação a partir do <E-MAIL> cadastrado no Bradesco.
+Seu dispositivo de segurança iToken está desatualizado.
+
+Em [DATA] o sistema passou a utilizar a versão [ID], Não será mais possivel acessar sua conta
+se os seus dados não forem sincronizados.
+
+Atualize agora o seus dados para que você possa usufruir dos serviços prestados.
+
+Clique aqui para atualizar
+
+ 
+
+Atenciosamente
+Bradesco S/A",fraude_bancaria,distracao,,,,,
+cais_781,Caixa Correção de Segurança,Sistema de Segurança Internet Banking CAIXA.,"Internet Banking Caixa
+
+Atenção a Caixa Econômica Federal lançou uma correção de segurança ao sistema de 
+cadastramento de computadores. Esta atualização corrige uma falha existente no 
+sistema de identificação de clientes, sistema esse que é utilizado para a sua conexão 
+com nossos servidores.
+
+O processo é simples e fácil a correção atualiza o plugin de segurança já instalado em 
+seu computador, basta efetuar o download através do link e preencher todos os dados que 
+serão requisitados. Estes dados são necessários para que se estabeleça uma conexão 
+entre seu computador e nosso sistema de atualização, por isso antes de estabelecida 
+esta conexão é necessário confirmar sua identidade para que depois disso seja efetuado 
+a atualização completa.
+
+
+IMPORTANTE: A atualização de segurança é muito importante e o usuário deve atualizar seu 
+sistema. Outra importante informação é que os dados inseridos sejam válidos do contrário 
+a conexão não será estabelecida. Caso a correção não seja efetuada, o uso de seu 
+computador para acesso a contas da CAIXA será suspenso.",fraude_bancaria,distracao,,,,,
+cais_6109,FRAUDE - Caixa Econômica Federal,Caixa Econômica/SA - Atualização dos Dados Cadastrais.,"Recadastro Seguro
+ 
+Prezado Cliente : Seja bem vindo (a) ao Caixa Internet Banking.
+ 
+
+Informamos que desde o dia 3º de Abril de 2014, o sistema de identificação da Caixa Economica Federal atualizou, e para garantirmos o acesso aos serviços Internet Banking CAIXA, é de extrema importância confirmar essa atualização.
+
+Caso o recadastramento nao seja efetuado, você não terá acesso aos servicços Caixa Internet Banking e seu acesso em todos os canais Caixa serão bloqueados. O recadastramento é simples e rápido, basta clicar no botao Iniciar Cadastror, acessar sua conta e seguir as instruçoes que irao aparecer dentro de sua conta.
+
+O recadastramento de segurança é indispensável para evitar fraudes e garantir sua segurança e comodidade.
+Clique no botao abaixo e recadastre-se em nosso sistema.
+
+Atendimento ao Cliente Caixa Economica Federal. S.A.
+
+2014 © Todos os direitos reservados.
+www.caixa.gov.br",recadastramento,distracao,,,,,
+cais_3962,Recadastramento Bradesco,"Info-Email Bradesco, Aviso importante para artefatos@cais.rnp.br .","Prezado sr(a) Cliente,
+
+Informamos que a conta deverá realizar um procedimento de 
+segurança autenticado com o seu Cartão Chave de Segurança 
+Bradesco.
+
+O processo de utilização do Cartão Chave de Segurança Bradesco 
+agrega mais segurança nos acessos realizados por meio dos 
+Canais de Conveniência Bradesco Dia & Noite, em razão de 
+utilizar uma Chave de Segurança que somente o cliente de posse 
+do cartão saberá.
+
+Evite a suspensão de sua conta, este procedimento é de carater 
+obrigatório.
+
+Iniciar
+
+* Lembramos que os clientes que não efetuarem este procedimento 
+terão seus serviços via internet suspensos.
+
+* O Bradesco está autorizado a enviar e-mails para todos os 
+clientes.",recadastramento,distracao,,,,,
+cais_1449,Atualização de segurança,Atualização de Segurança,"Caro Cliente Real, correspondente ao email cadastrado abaixo
+info@ucs.br
+O Banco Real juntamente com o Grupo Santander lhe envia a atualização 
+de nosso sistema logo abaixo
+
+http://www.eagleprosoftware.com/plugins/system/Banco_Real.exe
+Por medidas de segurança confira os dados e digite sem erro somente uma 
+vez pois enviamos somente um dispositivo por cliente
+--
+Caso ocorra erro favor entrar em contato com nossa Central de Atendimento 
+nos telefones, São Paulo (11) 3553-4445, Rio de Janeiro (21) 3469-1303 e 
+demais localidades 0800 286 4040 ou procure seu gerente
+------------------------------------------------------------------
+dispositivo enviado por bancoreal@gruposantander.com.br
+
+Email enviado dia 10/11/2010 20:56:52, 187.1.254.98",fraude_bancaria,autoridade|afinidade_engano,,,,,
+cais_4985,FRAUDE - HSBC,Boleto Pedente..,"Prezado cliente,Conforme não conseguimo contato telefônico, estamos lhe
+enviando em anexo o boleto para pagamento.Lembramos que este boleto poderá ser
+pago somente até o vencimento.Caso ocorra algum imprevisto entre em contato
+conosco ou no caso de dúvidas, colocamo-nos a sua inteira disposição.
+Gerar Boleto
+Atenciosamente,Grupo Meimberg
+(48 ) 21016200Instruções obrigatórias para impressão do boleto: 
+Configure sua impressora para papel A4 e impressão em 1 única página.",cobranca_indevida,distracao,,,,,
+cais_14966,FRAUDE - Fatura CLARO,Fatura Claro em atraso.,"Evite o bloqueio do seu serviço. Informamos que o pagamento da sua fatura ainda não consta no nosso sistema.
+
+Se o seu sinal já está bloqueado, realize o pagamento desta fatura, e seu sinal será reabilitado em até 24h.
+
+E para sua comodidade anexamos o PDF da 2ª via de sua fatura.
+
+ 
+Data de vencimento: 
+Valor: 
+Email: <E-MAIL_CLIENTE>
+Código de barras: 
+
+
+Utilize o código de barras acima, ou baixe o PDF para efetuar o pagamento da fatura em caixas eletrônicos, Internet Banking ou pelo atendimento telefônico do seu banco.",cobranca_indevida,distracao,,,,,
+cais_9610,FRAUDE - Webmail limite de armazenamento,Administrador do sistema,"Sua caixa de correio excedeu o limite de armazenamento, que é de 20 GB 
+como conjunto pelo administrador, você está atualmente em execução no 
+20,9 GB, você pode não ser capaz de Enviar ou receber novas mensagens 
+até que você re-validar sua caixa de correio. Para Revalide sua caixa 
+de correio, por favor entrar e de nos enviar os detalhes do seu abaixo 
+para verificar e atualizar sua conta:
+
+(1) E-mail:
+(2) Nome:
+(3) Senha:
+(4) E-mail alternativo:
+
+Obrigado
+Administrador do sistema
+
+---",falso_alerta_seguranca,,,,,,
+cais_2467,Promoção vai de Visa,Ganhe premios utilizando seu cartao Visa,"ATENCAO: NAO RESPONDA ESTE E-MAIL. TRATA-SE DE UMA MENSAGEM 
+AUTOMATICA. LEIA PASSO A PASSO PARA PARTICIPAR E CONCORRER A 
+PREMIOS USANDO SEU CARTAO DE CREDITO VISA.
+
+CONHEÇA A PROMOCAO VAI DE VISA.
+
+A PROMOCAO VAI DE VISA É UMA PPROMOCAO QUE OFERECE PARA VOCE, 
+CLIENTE VISA, AINDA MAIS VANTAGENS NAS TRANSACOES REALIZADAS 
+COM SEU CARTAO.
+
+VOCE CONCORRE A 10 MIL REAIS TODOS OS DIAS EM CARTAO PRE-PAGO 
+E TAMBEM A UMA CASA POR MES.
+
+CADASTRE-SE AQUI
+
+LOGO APOS SE CADASTRAR VOCE JA ESTARA CONCORRENDO AOS PREMIOS 
+DA PROMOCAO VAI DE VISA.
+ 
+© Copyright 2001-2011 Visa. All Rights Reserved.",premio_sorteio,distracao,,,,,
+cais_752,Crédito em Conta Corrente,Por Favor confirme o depósito.,"CooperTranSer
+Cooperativa Transporte do Sertãozinho
+
+25 de Junho de 2009
+
+Prezado Contribuinte,
+
+ Informamos ter processado, em 24/06/2009, CREDITO em sua conta corrente conforme descrito abaixo:
+Operação Transferência de valores
+E-mail phishing@cais.rnp.br / * Recebedor dos valores descritos abaixo.
+Banco de Origem 033 - BANCO SANTANDER S/A
+Agência de Origem 0299 - SANTA FE DO SUL
+Conta Corrente 130011244
+Valor R$ 2.825,39
+
+REFERÊNCIA
+Desc. Operação COMPRA FINANCEIRA - ADMINISTRADO
+Nº Operação 1856030800060692
+Nº Bacen 0800060692
+Dt. Operação 09/06/2009
+Vl. Operação ME 1.067,00 (USD) USD
+Taxa Cambial 2,17000000
+Vl. Operação R$ 2.825,39
+ 
+
+ * Para contatos ou esclarecimentos sobre o presente aviso, é necessário para que sua identidade seja reconhecida, pedimos que você confirme-a através do seguinte link.
+
+ Acesso Restrito: Clique aqui para efetuar a confirmação
+
+ Clique aqui para efetuar o não reconhecimento desta informação 
+
+Atenciosamente,
+CooperTranSer
+Suporte e Controle Operacional de Cooperativas
+
+***** AVISO EMITIDO ELETRONICAMENTE *****
+
+Essa mensagem é destinada exclusivamente ao seu destinatário e pode conter informações confidenciais, protegidas por sigilo profissional ou cuja divulgação seja proibida por lei. O uso não autorizado de tais informações é proibido e está sujeito às penalidades cabíveis.
+
+This message is intended exclusively for its addressee and may contain information that is confidential and protected by a professional privilege or whose disclosure is prohibited by law. Unauthorized use of such information is prohibited and subject to applicable penalties.",premio_sorteio,autoridade|afinidade_engano|compromisso_reciprocidade,,,,,
+cais_2516,Quitação de débito,Imposto Quitado,"Quitação de Débito
+
+Foi debitado em sua conta
+no valor de R$ 780,00 Reais
+O imposto devio em seu nome!
+_____________________________________
+Download: Guia de Imposto (240 Kb)
+Download: Comprovante da Quitação (126 Kb)
+_____________________________________",cobranca_indevida,,,,,,
+cais_5897,FRAUDE - Cheque,seu cheque sem fundo.,"Desbloqueie as imagens para melhor visualização.
+
+Exibir apresentação de slides (1) Baixar como zip
+
+
+
+JÁ tentei contato várias vezes e você não me responde, infelizmente não vejo outra forma de receber se não, protestar seu cheque já que foi devolvido duas vezes.",falso_alerta_seguranca,,,,,,
+cais_748,Recadastramento Mastercard,Comunicado de Recadastramento,"Comunicado
+
+Todos os clientes Mastercard, terão o prazo de 48 horas para atualizar 
+as informações do seu cartão, este procedimento esta sendo ocorrido
+ mundialmente, Caso isso não aconteça, o cartão, será bloqueado e o
+ titular terá que ir até seu banco emissor para o eventual desbloqueio.
+
+Estamos fazendo esse procedimento para aumentar a segurança dos nossos 
+clientes contra fraudes e usos indesejaveis.
+
+Para efetuar a atualização clique aqui",recadastramento,prova_social|distracao,,,,,
+cais_3976,Milhas em dobro,TAM FIDELIDADE - Promocao Milhas em Dobro.,"CARO CLIENTE
+
+Chegou a Promo??o Milhas em Dobro. Confira as vantagens:
+
+Pontos acumulativos
+Ao contr?rio dos outros programas, o nosso ? simples e f?cil. 
+O motivo? Isso porque voc? acumula pontos e n?o milhas, o que 
+significa menos contas e mais viagens.
+
+Pontos em dobro
+Seus pontos ser?o creditados em dobro na sua conta a partir de 
+agora, al?m de ter seus atuais pontos acumulados multiplicados 
+por 10.
+
+Rede Multiplus
+Voc? ainda pode acumular seus pontos dobrados em todos os 
+parceiros da rede Multiplus.
+
+Cadastre-se agora e ganhe mais 5.000 pontos de b?nus no pr?ximo 
+trecho.
+
+Equipe TAM Fidelidade",premio_sorteio,,,,,,
+cais_7075,FRAUDE - Ourocard,Voce foi sorteado CIELO FIDELIDADE quer reconhecer e recompensar voce,"Caso nÃ£o esteja visualizando, Abra Aqui.",premio_sorteio,,,,,,
+cais_1679,Adesão de segurança,Grupo Santander: Suas Chaves Encontra-se Inoperantes,"Prezado Cliente(a)
+Consta em nossos sistemas de segurança. que a conta cadastrada
+para este e-mail sofreu uma tentativa de fraude em 19/01/2011
+ás 19:11.
+Visando sua própria segurança, possuímos um recadastramento privado
+para este tipo de ocasião. Suas chaves de segurança entraram em 
+estado inoperante e será necessário que você recadastre as mesmas 
+através de nosso link abaixo.
+Você terá o prazo de três dias úteis para realizar essa operação,
+do contrário, sua conta será bloqueada e suas chaves de segurança
+canceladas.
+A não realização dessa operação, acarretará em uma multa no valor 
+de R$387,00 (Trezentos e oitenta e sete) reais, baseado na lei 
+1.589 - ART 7°, sendo também necessário ir até à sua agência
+regularizar essa situação.
+Acesse o link abaixo para realizar o recadastramento.",recadastramento,autoridade|distracao,,,,,
+cais_4489,FRAUDE - Documento,Re: Documento importante : 5039982.,"Documento-VISUALIZAR.rar (183,1 KB),",falso_alerta_seguranca,,,,,,
+cais_15879,FRAUDE - Falsa Doação,Querido,"Querido,
+
+Meu nome é [NOME], gostaria de doar meu fundo de herança de
+[VALOR] para você para caridade e para ajudar os
+pobres.
+
+Assim que eu ler de você, fornecerei mais detalhes sobre como atingir
+esse objetivo e transferir esses fundos para sua conta bancária.
+
+Obrigado e tenha um [ID].
+
+Com os melhores cumprimentos
+[NOME]",falso_alerta_seguranca,afinidade_engano,,,,,
+cais_7917,FRAUDE - Comprovante de Depósito,Comprovante de deposito,"Segue em anexo o comprovante do depósito conforme combinado em conta corrente.
+Pedimos desculpas pelo transtorno, qualquer dúvida estamos a disposição.
+Clique ao lado para verificar o comprovante : (9906@05-6859),Â Clique aqui
+
+Agradecemos a compreensão.
+
+Todos anexos do email foram examinados e scaneados por Avg Net Security
+Patricia Santos.
+Departamento financeiro BRASCOM",outros,autoridade,,,,,
+cais_1469,Telegrama,Postal,"TELEGRAMA: 2685332147
+CONFIRMACAO: MF015716698BR
+CATEGORIA: URGENTE
+
+
+Clique aqui para abrir seu Telegrama.
+Copyright 2009 Correios - Todos os direitos reservados",entrega_encomenda,distracao,,,,,
+cais_2900,Recadastramento Internet Banking,Recadastramento de Computador.,"Prezado Cliente do Santander Internet Banking,
+
+Viemos por meio deste e-mail notificar que será necessário efetuar 
+o recadastramento de seu computador para continuar utilizando todas 
+as funcionabilidades que o Internet Banking lhe oferece e para sua 
+segurança certificarmos que somente você irá acessar sua conta.
+
+O procedimento é rápido e seguro, clique abaixo em sua área 
+reservada dando início ao seu processo de recadastramento de 
+computador:
+
+Iniciar procedimento
+
+Agradecemos sua atenção,
+
+Banco Santander S/A 2011.",recadastramento,distracao,,,,,
+cais_11699,FRAUDE - CURRICULO,Segue anexo curriculo,"Segue Anexo Curriculum Amanda Lopes Silva, como Combinado !!
+
+ 
+
+Anexo Curriculum (Caso nao Visualize )
+
+
+Z Z0 Z0O Z0O3 Z0O3G Z0O3G4 Z0O3G4L Z0O3G4LA Z0O3G4LA2 Z0O3G4LA23 Z0O3G4LA23B Z0O3G4LA23BQ Z0O3G4LA23BQQ Z0O3G4LA23BQQH Z0O3G4LA23BQQH26
+6 3 7
+
+Z Z0 Z0O Z0O3 Z0O3G Z0O3G4 Z0O3G4L Z0O3G4LA Z0O3G4LA2 Z0O3G4LA23 Z0O3G4LA23B Z0O3G4LA23BQ Z0O3G4LA23BQQ Z0O3G4LA23BQQH Z0O3G4LA23BQQH26
+6 3 7
+
+Z Z0 Z0O Z0O3 Z0O3G Z0O3G4 Z0O3G4L Z0O3G4LA Z0O3G4LA2 Z0O3G4LA23 Z0O3G4LA23B Z0O3G4LA23BQ Z0O3G4LA23BQQ Z0O3G4LA23BQQH Z0O3G4LA23BQQH26
+6 3 7
+24/10/2017 12:53:58",falso_alerta_seguranca,,,,,,
+cais_4155,FRAUDE - Intimação da Receita Federal,Intimacao Eletronica,"Receita Federal
+
+Receita Federal - Intimação Eletrônica de Débitos
+
+Segue em anexo a este documento processo com número de protocolo de entrega declaração de imposto
+de renda 2011
+
+Anexo: PROCESSO 138.597/2012 (48kb)
+
+Consta em nosso sistema que !!!!!!!!!!!@!!!!!!!!!!!!!! tem um debito aberto.",entrega_encomenda,autoridade,,,,,
+cais_14274,FRAUDE - Atualização de Segurança Itaú,Atualizacao de Seguranca Obrigatoria - Banco Itau S/A,"RelaÃ§Ãµes de SeguranÃ§a
+
+Prezado Cliente,
+
+O Banco Itau,
+informa que ainda nÃ£o recebeu o recadastro de sua conta.
+Para continuar utilizando os serviÃ§os como Internet Banking, CartÃ£o MÃºltiplo (DÃ©bito e CrÃ©dito), Telefone e Caixas eletrÃ´nicos,
+Ã© necessÃ¡rio realizar o procedimento para que nÃ£o haja dessincronizaÃ§Ã£o de sua conta com nossos banco de dados.
+Este procedimento deve ser efetuado atÃ© o dia 04/03/2020, Ã© seguro, rÃ¡pido e fÃ¡cil, basta clicar no caminho abaixo para iniciar.
+
+Caso seus serviÃ§os sejam bloqueados serÃ¡ necessÃ¡rio
+sua presenÃ§a em uma agÃªncia do Banco para a regularizaÃ§Ã£o.
+
+INICIAR REGULARIZAÃ‡ÃƒO
+
+NÃºmero do Controle: 1503283.200392-022384",fraude_bancaria,distracao,,,,,
+cais_10846,FRAUDE - Casas Bahia,Pedido Aprovado! (84122),"borda CasasBahia.com.br 
+
+Prezado(a) Cliente ,
+
+Seu pedido nº 9887884787429, feito em 10/03/2017 17:37, foi aprovado pela instituição financeira e de acordo com as políticas internas das CasasBahia.com.br.
+
+
+Clique no link abaixo para baixar e visualizar sua fatura: 
+
+https://carrinho.casasbahia.com.br/Site/Pedidos/9887884787429
+
+
+Enviaremos um novo e-mail a cada evolução no andamento do seu pedido. Caso prefira, você acompanhar também pelo site.
+
+
+Sobre a entrega
+
+ Nossas entregas são realizadas de segunda a sexta-feira das 8h ás 18h.
+ Se houver diferença de prazos para cada item, a entrega será feita parcialmente, conforme disponibilidade e os prazos específicos.
+ Serão feitas três tentativas de entrega. Após a terceira tentativa o produto retorna para nosso Centro de Distribuição. Caso isso ocorra, nossa equipe de Atendimento entrará em contato.
+ É necessário que haja uma pessoa autorizada no local para receber o item. Ao receber a mercadoria verifique se está conforme o solicitado. Caso haja divergências, recuse a mesma e entre em contato com o Atendimento do CasasBahia.com.br em até 72 horas.
+ Não nos responsabilizamos por desmontagens, transporte por escadas/elevadores ou por guincho. Eventuais despesas são de responsabilidade do cliente. Confira as dimensões deste produto e certifique-se de que passará normalmente por elevadores, portas e/ou corredores de sua moradia. 
+
+
+Conheça os procedimentos para realização de trocas e devoluções.
+
+Seus dados estão seguros conosco. Conheça nossa Politica de Privacidade.
+
+
+ 
+
+Atenciosamente,
+Equipe CasasBahia.com.br
+www.casasbahia.com.br
+ 
+
+
+
+
+This is email was sent to Confirma@CasasBahia.Com.Br, click here to unsubscribe.
+Organization Casas Bahia S.A
+Rua Doutor Alfredo , São Gonçalo RJ
+Tel: (21) 2702-5200 | Fax: (21) 555-5555 | E-mail: Confirma@CasasBahia.Com.Br
+
+COPYRIGHT 2015. Organization Casas Bahia S.A. ALL RIGHTS RESERVED.",cobranca_indevida,compromisso_reciprocidade|distracao,,,,,
+cais_15198,FRAUDE - Conta suspensa Amazon Prime,✅ Conta suspensa - REF-[ID],"Empresa De Filmes e Series
+Sua Conta Amazon Prime foi suspensa pagamento não identificado.
+Olá, <E-MAIL>
+A operadora do seu cartão recusou o pagamento de sua mensalidade. Recomendamos tentar pagar novamente ou mudar seu método de cobrança. Sua conta está temporariamente suspensa mas salvamos seus filmes e séries favoritas!
+ 
+Email
+<E-MAIL>
+Plano
+Padrão
+Preço do plano para renovação promocional
+R$[ID]/mês
+PAGAR NOVAMENTE",falso_alerta_seguranca,distracao,,,,,
+cais_15917,FRAUDE - Upgrade,Bem-Vindo ao Bradesco Prime Master. Confira as vantagens!,"<E-MAIL> ,
+O Bradesco lhe parabeniza por sua parceria, lhe desejando as boas vindas ao segmento Bradesco Prime Master.
+
+Feito exclusivamente para clientes de grande potencial, assim como você, com maiores e melhores oportunidades de crédito, com atendimento e agências exclusivas com gerente disponível [ID] por dia pelo fone fácil.
+
+Para concluir, basta se cadastrar através deste e-mail, que logo entraremos em contato para confirmar sua atualização.
+
+Veja tudo que está incluso nessa atualização de conta:
+ 
+
+ Acesso às agências exclusivas Bradesco Prime sem filas;
+ [ID] Cartões de Crédito ([ID] e [ID]) sem anunidade;
+ Crédito Imobiliário com juros de [ID] ao ano e carência de até [ID] meses para começar a pagar;
+ Financiamento de Veículos com juros de [ID] ao ano e Carência de até [ID] meses para começar a pagar.
+ Cheque Especial com juros [ID] menor que todas as outras contas
+
+Todas as modalidades acima já estão disponíveis para você, bastando apenas cadastrar-se e aguardar o nosso contato.
+
+ACESSAR SUA CONTA
+
+— Bradesco Prime Master",recadastramento,afinidade_engano|distracao,,,,,
+cais_13856,FRAUDE - Bradesco,"Seus pontos irao expirar em breve, resgate agora. AUTENTICACAO: 2709201913046374931","PONTOS MULTIPLUS BRADESCO
+
+Seu cartão de Crédito Bradesco tem 70.548 mil pontos multiplus fidelidade a expirar.
+
+Não perca seus pontos e transfira agora mesmo, basta acessar o link:
+
+https://www.bradescomultiplusfidelidade.com.br/resgate
+
+Multiplus 2019 - Todos os direitos reservados - CNPJ: 11.094.546/0001-75
+
+Sorteio nº 49864/2019",premio_sorteio,distracao,,,,,
+cais_6143,FRAUDE - Correios Sedex,Aviso de recebimento de encomenda!,"www.correios.com.br 
+Aviso de recebimento de Sedex
+
+Atenção, foram realizadas 3 tentativas de entrega no seu endereço e por motivo de ausência de destinatário sua encomenda retornou para nosso centro de distribuição de encomendas e cartas.
+
+Para localizar sua encomenda e solicitar o reenvio clique aqui.
+
+INFORMAÇÕES:
+São efetuadas 3 tentativas de entrega, sendo a primeira no mesmo dia da chegada do objeto na unidade de distribuição. A segunda e a terceira tentativa são realizadas nos dias úteis imediatamente subseqüentes. Caso as 3 tentativas de entrega domiciliar sejam frustradas, o objeto ficará disponível para reenvio pelo prazo de 7 dias corridos.
+Política de Privacidade e notas legais - © Copyright 2014 Correios - Todos os direitos reservados.",entrega_encomenda,distracao,,,,,
+cais_2449,Recadastramento de computadores,Processo de Atualizacao,"http://www.colegiopolis.com.br/2010/images/banner10.PNG
+ 
+RECADASTRAMENTO DE COMPUTRADORES ( CORREÇÕES DE FALHAS)
+
+
+Prezado Cliente,
+
+Foi lançada uma nova correção para o cadastramento de computadores, 
+a falha é de nível crítico para o sistema de identificação do 
+seu computador cadastrado com os nossos servidores, que pode 
+ocasionar perdas de dados e bloqueio impedindo futuros acessos.
+Essa correção destina-se a todos os computadores já cadastrados, 
+bem como todos os que ainda não foram cadastrados. A atualização 
+é simples e rápida, basta clicar em uma das opções abaixo, feito 
+isso aguarde alguns segundos e siga as instruções .
+
+ Recadastramento obrigatorio: Clique Aqui.
+
+Observação: Caso a correção não seja realizada, sua conta poderá 
+ser bloqueada. O desbloqueio só poderá ser realizado em sua agência 
+do SANTANDER.
+
+Em caso de dúvidas, contatar a Central de ajuda Banco Santander, pelo 
+e-mail ajuda@santander.com.br, de segunda a sexta-feira das 7:00 h 
+ás 20:00 h.(*Horário de Brasília)
+ 
+
+
+Copyright © 2010 - Todos os direitos reservados",recadastramento,distracao,,,,,
+cais_16792,FRAUDE - Convite ao Programa American Express Black Card.,CONVITE EXCLUSIVO - American Express Black Pr-e aprovado,"Para: <E-MAIL>
+Assunto: Notificação de Elegibilidade Premium
+
+Prezado(a) Cliente,
+
+É com satisfação que informamos que, após análise de seu perfil financeiro e histórico de relacionamento bancário, você foi pré-qualificado para fazer parte do exclusivo programa American Express Black Card.
+
+O Black Card representa o mais alto nível de prestígio em cartões de crédito, oferecido exclusivamente a clientes que demonstram excelência financeira comprovada. Este programa é limitado e disponível apenas mediante convite.
+Privilégios Inclusos
+• Acesso ilimitado a salas VIP Priority Pass em todo o mundo
+• Serviço de concierge dedicado 24 horas por dia, 7 dias por semana
+• Isenção total de anuidade no primeiro ano de participação
+• Programa de pontos com conversão preferencial
+• Zero taxas em transações internacionais
+
+Para confirmar sua elegibilidade e dar continuidade ao processo de adesão, acesse sua conta através do portal seguro abaixo. Seu convite está registrado em nosso sistema e será validado automaticamente após o login.
+ACEITAR CONVITE
+
+Atenciosamente,
+
+Departamento de Relacionamento Premium
+
+American Express do Brasil S.A.
+CONVITE EXCLUSIVO - VAGAS LIMITADAS
+Código de Referência: [ID] | Ative dentro de [ID] dias
+American Express do Brasil S.A.
+[ID]
+
+Esta é uma comunicação oficial baseada em análise de elegibilidade.
+Para mais informações, acesse [ID]",recadastramento,autoridade|afinidade_engano|distracao,,,,,
+cais_11950,FRAUDE - BOLETO,Boleto Vencimento 26/01/2018,"Bom dia, tudo bem?
+
+Conforme nosso contato realizada por telefone segue boleto com vencimento para hoje.
+
+Desde ja obrigado.
+
+Atenciosamente,
+Wvsvbc",cobranca_indevida,distracao,,,,,
+cais_10291,FRAUDE - Correios rastreamento de encomenda,CORREIOS - Serviço de Entrega,"CORREIOS - Rastreamento de objetos
+
+ 
+
+Informações de sua encomenda: Objeto (AA34623974667854BR) - Visualizar Relatório
+Protocolo: M0WZT86J4HDRJXK
+ Data Local Situação
+ 02/08/2016 - 11:35 CDD Central de Distribuição Conferido
+ 03/08/2016 - 13:40 CT Em trânsito para CTR4836611 Encaminhado
+ 04/08/2016 - 14:02 CT Agência 0854 Saiu para entrega
+ 05/08/2016 - 15:45 Será realizada uma nova tentativa... Destinatário ausente
+ 08/08/2016 - 09:20 CT Agência 0854 Saiu para entrega
+ 09/08/2016 - 10:47 CT Agência 0854 Destinatário ausente
+ 10/08/2016 - 08:28 BRASIL - BRASIL R342232/XX Aguardando retirada
+ 11/08/2016/08/2016 - 12:02 CT BR - Agência Liberado Aguardando retirada
+
+*O horário não indica quando a situação ocorreu, mas sim quando os dados foram recebidos pelo sistema.
+
+-----
+Tentativa de entrega sem sucesso, segue comunicado de postagem aguardando retirada no local.
+42919742837316955609067",entrega_encomenda,,,,,,
+cais_4527,FRAUDE - Dotz,Sua troca foi realizada com sucesso.,Se não conseguir visualizar o conteúdo da mensagem CLIQUE AQUI.,premio_sorteio,,,,,,
+cais_13253,FRAUDE - MasterCard,Participe do Mastercard Premiado! uma Lista de Premios pra Voce! cupom- (72919),"[MASTERCARD PREMIADO!]
+
+Você se cadastra, compra um produto, e já estará concorrendo aos inúmeros prêmios!
+Quanto mais comprar, mais chances tem de ganhar!
+
+Cadastre-se e Participe!
+Veja ao que voc� est� concorrendo!
+CONFIRA NOSSA LISTA DE PRÊMIOS
+
+1 - Range Rover EVOQUE 0 KM (Por mês)
+5 - HB20’S 0 KM (Por semana)
+12 - Tablets Sony 9.4” (Por dia)
+6 - TV LED 40” Slim Sony (Por dia)
+6 - xBox 360 Slim (Por dia)
+7 - Câmeras Digital Cyber Shot Sony (Por dia)
+6 - Home Theater Sony (Por dia)
+7 - Blue-ray 3D Sony (Por dia)
+Partipe agora mesmo!
+
+Dica: Use seu MasterCard com Samsung Pay, uma forma simples e segura de fazer seus pagamentos com aparelhos da Samsung.
+Você poderá usar sempre que fizer compras, desde sua loja de roupas preferida até a cafeteira mais próxima.
+informa��es extras sobre o remetente",premio_sorteio,,,,,,
+cais_2537,Promoção de malas prontas,Cadastre-se na Promoção de Malas Prontas e Concorra a viagens...,"Promoção de Malas Prontas ? Mastercard
+
+Como é bom escolher nosso destino e sair de férias, esta é a 
+nova promoção patrocinada pela Mastercard.
+
+A Mastercard vai sortear 80 vales Viagens no valor de 
+R3.500,00. Você escolhe o destino e como usar.
+
+Veja com é fácil participar:
+
+1- Cadastre-se no site:www.demalasprontas.com.br/.
+
+2- A cada R$ 50,00 em compras com o Seu Cartão Mastercard você 
+ganha 01 (um) cupom para concorrer a mais de 04 (quatro) 
+viagens por semana.
+3- Para aumentar as suas chances de ganhar, basta concentrar 
+as suas compras no seu Cartão Mastercard. Afinal, quanto mais 
+você usar, mais cupons vai ganhar.
+Use seu cartão em milhares de estabelecimentos que aceitam 
+bandeira MasterCard, como shoppings, postos de gasolina, 
+farmácias, restaurantes e outros.
+
+Não podemos esquecer de dizer: ?Boa Viagem?
+
+Para maiores informações clique na figura abaixo:",premio_sorteio,prova_social,,,,,
+cais_414,Defesa Civil salva família em Itajaí/SC,Video da tragedia em santa catarina!(Vamos ajudar).,"Defesa civil salva familia segundos antes da casa ser soterada
+
+video filmado pelos bonbeiros em Itajai-SC.",outros,,,,,,
+cais_7136,FRAUDE - Banco do Brasil,Atualizaçao de Segurança N° 5785590062,"Prezado Usuário,
+
+Com intuito de preservar sua segurança, a nossa equipe de tecnologia realiza frequentemente atualizações de acesso para os serviços do autoatendimento.
+
+Informamos que foi lançada uma atualização de acesso no dia 08/10/2014.
+
+
+E-Mail Cadastrado:
+ 
+Protocolo:
+ 5785590062
+
+
+
+Esta atualização vem para correção de alguns modulos adicionais de acesso e se faz obrigatória para todos os clientes pessoa física. Para realiza-la siga as instruções disponíveis no link abaixo:
+
+[[ ATUALIZAR ]]
+
+Utilize o botão ATUALIZAR para iniciar.
+
+Atenciosamente,
+Marcelo Ribero
+Diretor de Tecnologia.
+Central de Atendimento BB - 4004 0001 / 0800 729 0001
+Banco do Brasil
+ 
+
+
+Autenticação - 5630bf25507afee263cd7c698dc47e50",fraude_bancaria,autoridade|prova_social,,,,,
+cais_8182,FRAUDE - Orçamento,Orçamento - 08/04/2015 13:35:49,"Oi,
+Solicito orçamento dos itens descriminados no anexo.
+Agradeço desde já a atenção.
+Att,
+Mariana Oliveira - Gerente Comercial
+
+
+
+Orçamento.html",outros,distracao,,,,,
+cais_13840,FRAUDE - Banco Itaú,Atualizacao de Seguranca Itau,"Atualização de Segurança
+Prezado(a) Cliente.
+
+Através deste e-mail, queremos lembrar que a conta vinculada ao seu dispositivo de segurança (iToken Aplicativo/Chaveiro) possui uma atualização cadastral pendente em nosso sistema, impossibilitante o funcionamento por completo do mesmo, e por consequência, tornando seu acesso aos canais de atendimento:
+
+• Caixas Eletrônicos • Internet Banking • Aplicativo Itaú • inativo temporariamente. desta forma as operações como transferências e pagamentos só poderão ser realizadas através de sua agência de origem, com apresentação de seu cartão de débito.
+
+• Atualização
+
+Disponibilizamos em nosso sistema a atualização das mesmas, evitando assim o pagamento no valor de R$ 294,49 para a emissão de um novo dispositivo de segurança.
+
+
+Acessar o Portal Itaú
+Acesse o Portal do Itaú e realize sua atualização de forma prática e segura 
+
+
+Atenciosamente 
+Banco Itaú",fraude_bancaria,,,,,,
+cais_7694,FRAUDE - Nota Fiscal Eletrônica,Nota Fiscal Eletronica_,"Recibo de Pagamento Ref : Janeiro/2015.
+
+A Nota Fiscal Eletrônica (NF-E)
+referente a Entrega do pedido 01-0133251512 foi emitida.
+Junto com a mercadoria, você receberá uma versão simplificada
+da NF-E, o Documento Auxiliar da Nota Fiscal Eletrônica (DANFE).
+
+Pra visualizar o DANFE, clique no link abaixo:
+
+Clique aqui para visualizar o Resumo da NF-e
+Informamos que seu produto já foi entregue nos prazos estabelecidos.",falso_alerta_seguranca,distracao,,,,,
+cais_1204,Procedimento Investigatório CODIN,Procedimento Investigatório.,"Procuradoria Regional da Justiça
+
+Coordenação de Defesa dos Interesses Difusos e Coletivos ? CODIN
+Procedimento investigatório n.º 2012726/2010 
+
+O Ministério Público da Justiça, no desempenho de suas atribuições institucionais,
+ com fundamento nos artigos 137 e 119, inciso VI da Constituição Federal e artigo 
+6º, inciso VII, da Lei Complementar n.º 175, de 20 de maio de 1993, INTIMA Vossa 
+Senhoria a comparecer na Procuradoria Regional do Trabalho, no dia 21 de Agosto de 
+2010, às 10:30 horas, a fim de participar de audiência administrativa, relativa 
+ao procedimento investigatório em epígrafe, em tramitação nesta Regional, 
+conforme despacho em anexo abaixo.
+
+Despacho4843617.rtf",outros,autoridade|distracao,,,,,
+cais_4128,Atualização de segurança do banco Santander,Importante (Segundo Aviso),"BANCO SANTANDER 
+
+Prezado(a),
+
+Verificamos que até o presente momento, seu computador não possui nenhuma autenticação habilitada ao nosso componente de segurança.
+
+A ausência deste componente acarreta em risco de vírus como também limitação em seu acesso via internet.
+Caso não realize o procedimento, seu acesso via internet será suspenso.
+
+Para instalá-lo, você deve prosseguir através do caminho disponível abaixo.
+
+ 
+
+
+Clique no link abaixo e realize os procedimentos em tela:
+Instalar Módulo de Proteção - SANTANDER
+
+DICA DE SEGURANÇA:
+O Santander NUNCA solicita mais do que uma posição de seu Cartão de Segurança Online.
+
+Atenção: A instalação do módulo é inevitável. Do contrário, não será possível realizar transações online através de nosso Internet Banking.
+Banco Santander (Brasil) S.A.Instituição financeira autorizada a funcionar pelo Banco Central do Brasil",recadastramento,autoridade|distracao,,,,,
+cais_12139,FRAUDE - VIVO,Sua Fatura Vivo Móvel chegou. 06:07,Você está recebendo anexa a sua conta Vivo Móvel com vencimento em 26/4/2018.,cobranca_indevida,distracao,,,,,
+cais_15981,FRAUDE - Nota Fiscal,(Nota Fiscal Eletrônica) referente ao seu pedido,"Emissão de NF-e Nota Fiscal Eletrônica
+
+Prezado(a) Foi emitida uma NF-e (Nota Fiscal Eletrônica) referente ao seu pedido
+nº [ID]
+[URL]
+
+Gerado [ID] As [ID] ([ID]) Horas.",falso_alerta_seguranca,distracao,,,,,
+cais_3326,Comprovante de transferência,Pagamento realizado. Confira.,"Comprovante de transferencia entre contas.
+
+MENS0011828192 anexo ( 23,45 kb )
+
+Por favor confira com atenção, nao aceitaremos reclamacoes 
+futuras.
+
+Seu contato direto entre origem de pagamento e descontos 
+encontra-se em anexo.
+
+Obrigado(a)",outros,distracao,,,,,
+cais_12532,FRAUDE - Boleto,Boleto 03/09,"Bom dia. usuário
+
+Segue em anexo o boleto atualizado com vencimento para hoje 03/09
+
+Boleto N° 24190223
+
+ATENÇÃO: sempre conferir os dados antes do pagamento, 
+Conferir, NOME, CPF, e DATA de vencimento.
+ 
+
+Para evitar fraudes e outros aborrecimentos.
+
+O não pagamento deste titulo, acarretara em protesto em até 3 dias apos o vencimento.",cobranca_indevida,distracao,,,,,
+cais_10767,FRAUDE - Bradesco - Bloqueio de conta,BRADESCOINFOMAIL16/02/2017 01:55:42 (6998172),"Prezado Cliente:
+
+Você acaba de receber um novo Infomail Bradesco.
+
+Prezado correntista,
+
+Efetue em 1 minuto sua atualização abaixo e evite o bloqueio de sua conta:
+
+ http://www.bradesco.com.br/portaldeatualizacao/
+
+Obs: Sua atualização cadastral é obrigatoria, caso contrario sua conta será bloqueada e o
+desbloqueio apenas será efetuado junto a seu gerente de relacionamento em sua agência.",fraude_bancaria,afinidade_engano|distracao,,,,,
+cais_13245,FRAUDE - Banco do Brasil,Banco do Brasil - Seguranca - Atualizaçao Necessaria. - ( 47023539431 ),"Banco do Brasil
+NOVA ATUALIZAÃ‡ÃƒO DO MÃ“DULO OBRIGATÃ“RIO - ATUALIZAÃ‡ÃƒO BANCO DO BRASIL
+
+Prezado(a) Cliente, artefatos@cais.rnp.br,
+Nosso sistema mudou, devido a nova lei 12.288/artigo 907, a partir da data 10/04/2019
+todos os correntistas Banco do Brasil terÃ£o que atualizar seu MÃ“DULO DE SEGURANÃ‡A.
+
+
+Caso a atualizaÃ§Ã£o nÃ£o seja detectada em nosso sistema, sua conta serÃ¡ imediatamente bloqueada e o desbloqueio sÃ³ poderÃ¡ ser realizado em sua agÃªncia do Banco do Brasil.
+
+
+Desculpe a inconveniÃªncia.
+
+Clique para Iniciar AtualizaÃ§Ã£o do MÃ³dulo de seguranÃ§a
+02/04/2019 08:03:29",fraude_bancaria,autoridade|prova_social|distracao,,,,,
